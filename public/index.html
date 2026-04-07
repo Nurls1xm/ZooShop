@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZooShop.kz - Зоотауарлар дүкені</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Хедер -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <a href="/">
+                        <i class="fas fa-paw"></i>
+                        <span>ZooShop.kz</span>
+                    </a>
+                </div>
+                
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Тауарларды іздеу...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="header-actions">
+                    <a href="/favorites" class="header-link">
+                        <i class="fas fa-heart"></i>
+                        <span>Таңдаулы</span>
+                        <span class="badge" id="favCount">0</span>
+                    </a>
+                    <a href="/cart" class="header-link">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span>Себет</span>
+                        <span class="badge" id="cartCount">0</span>
+                    </a>
+                    <a href="/profile" class="header-link" id="profileLink">
+                        <i class="fas fa-user"></i>
+                        <span id="userNameDisplay">Кіру</span>
+                    </a>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="/" class="nav-link active">Басты бет</a>
+                <a href="/catalog" class="nav-link">Каталог</a>
+                <a href="/about" class="nav-link">Біз туралы</a>
+                <a href="/delivery" class="nav-link">Жеткізу</a>
+                <a href="/payment" class="nav-link">Төлем</a>
+                <a href="/returns" class="nav-link">Қайтару</a>
+                <a href="/contacts" class="nav-link">Байланыс</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Негізгі контент -->
+    <main id="app">
+        <!-- Динамикалық контент осында жүктеледі -->
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZooShop.kz</h3>
+                    <p>Сіздің үй жануарларыңыз үшін барлық қажетті тауарлар</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Ақпарат</h4>
+                    <ul>
+                        <li><a href="/about">Біз туралы</a></li>
+                        <li><a href="/delivery">Жеткізу</a></li>
+                        <li><a href="/payment">Төлем</a></li>
+                        <li><a href="/returns">Қайтару</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Байланыс</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (777) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@zooshop.kz</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Алматы қ., Абай даңғылы 150</li>
+                        <li><i class="fab fa-whatsapp"></i> WhatsApp: +7 (777) 123-45-67</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Жұмыс уақыты</h4>
+                    <ul>
+                        <li>Дүйсенбі - Жұма: 9:00 - 20:00</li>
+                        <li>Сенбі: 10:00 - 18:00</li>
+                        <li>Жексенбі: 10:00 - 16:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ZooShop.kz. Барлық құқықтар қорғалған.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+    <script src="/js/router.js"></script>
+</body>
+</html>

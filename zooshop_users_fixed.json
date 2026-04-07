@@ -1,0 +1,8002 @@
+[
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Касымов",
+    "email": "bauyrzhan.kasymov0@gmail.com",
+    "phone": "+77063934283",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Сейткали",
+    "email": "arman.seitkali1@gmail.com",
+    "phone": "+77072313131",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova2@gmail.com",
+    "phone": "+77772271047",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova3@gmail.com",
+    "phone": "+77001601292",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova4@gmail.com",
+    "phone": "+77005926888",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov5@gmail.com",
+    "phone": "+77782729140",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ермекова",
+    "email": "aruzhan.ermekova6@gmail.com",
+    "phone": "+77717438715",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov7@gmail.com",
+    "phone": "+77476196288",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Нурмагамбетова",
+    "email": "gulnar.nurmagambetova8@gmail.com",
+    "phone": "+77003267807",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova9@gmail.com",
+    "phone": "+77067977804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Касымова",
+    "email": "ainur.kasymova10@gmail.com",
+    "phone": "+77773024545",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova11@gmail.com",
+    "phone": "+77002213405",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Сейткалиа",
+    "email": "ainur.seitkalia12@gmail.com",
+    "phone": "+77057064736",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ахметов",
+    "email": "nurlan.ahmetov13@gmail.com",
+    "phone": "+77475075717",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova14@gmail.com",
+    "phone": "+77071598869",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov15@gmail.com",
+    "phone": "+77476819848",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Бекова",
+    "email": "dina.bekova16@gmail.com",
+    "phone": "+77778819756",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov17@gmail.com",
+    "phone": "+77759817019",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Жақсыбекова",
+    "email": "aigul.zhaksybekova18@gmail.com",
+    "phone": "+77082639353",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova19@gmail.com",
+    "phone": "+77474931530",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ермекова",
+    "email": "zhanar.ermekova20@gmail.com",
+    "phone": "+77014306086",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov21@gmail.com",
+    "phone": "+77781594402",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova22@gmail.com",
+    "phone": "+77473585062",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Смагулов",
+    "email": "marat.smagulov23@gmail.com",
+    "phone": "+77063452525",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Нурмагамбетова",
+    "email": "gulnar.nurmagambetova24@gmail.com",
+    "phone": "+77056211161",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova25@gmail.com",
+    "phone": "+77062147870",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Нурмагамбетов",
+    "email": "marat.nurmagambetov26@gmail.com",
+    "phone": "+77762683135",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Касымова",
+    "email": "gulnar.kasymova27@gmail.com",
+    "phone": "+77052986784",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Касымов",
+    "email": "bauyrzhan.kasymov28@gmail.com",
+    "phone": "+77759341109",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Тлеубергенов",
+    "email": "askar.tleubergenov29@gmail.com",
+    "phone": "+77478689985",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ахметова",
+    "email": "aruzhan.ahmetova30@gmail.com",
+    "phone": "+77478060173",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Жақсыбекова",
+    "email": "aigul.zhaksybekova31@gmail.com",
+    "phone": "+77018297917",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Омарова",
+    "email": "aigul.omarova32@gmail.com",
+    "phone": "+77025250033",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Смагулова",
+    "email": "madina.smagulova33@gmail.com",
+    "phone": "+77781858944",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova34@gmail.com",
+    "phone": "+77053749984",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Бекова",
+    "email": "gulnar.bekova35@gmail.com",
+    "phone": "+77055908261",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova36@gmail.com",
+    "phone": "+77004921475",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Сейткалиа",
+    "email": "ainur.seitkalia37@gmail.com",
+    "phone": "+77013543554",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov38@gmail.com",
+    "phone": "+77058693331",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali39@gmail.com",
+    "phone": "+77006539958",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova40@gmail.com",
+    "phone": "+77079711956",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Касымов",
+    "email": "nurlan.kasymov41@gmail.com",
+    "phone": "+77064177557",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Сейткалиа",
+    "email": "nazerke.seitkalia42@gmail.com",
+    "phone": "+77019827867",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Смагулова",
+    "email": "nazerke.smagulova43@gmail.com",
+    "phone": "+77476895594",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov44@gmail.com",
+    "phone": "+77027969098",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Тлеубергенов",
+    "email": "arman.tleubergenov45@gmail.com",
+    "phone": "+77714294553",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Смагулова",
+    "email": "madina.smagulova46@gmail.com",
+    "phone": "+77783153463",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Касымова",
+    "email": "ainur.kasymova47@gmail.com",
+    "phone": "+77472144766",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov48@gmail.com",
+    "phone": "+77775364528",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov49@gmail.com",
+    "phone": "+77014707848",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov50@gmail.com",
+    "phone": "+77016790692",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Сейткали",
+    "email": "marat.seitkali51@gmail.com",
+    "phone": "+77081884135",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Касымов",
+    "email": "aidar.kasymov52@gmail.com",
+    "phone": "+77753036311",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov53@gmail.com",
+    "phone": "+77054987507",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Тлеубергенов",
+    "email": "bauyrzhan.tleubergenov54@gmail.com",
+    "phone": "+77014042278",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Смагулов",
+    "email": "nurlan.smagulov55@gmail.com",
+    "phone": "+77785512726",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova56@gmail.com",
+    "phone": "+77025356918",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Жақсыбекова",
+    "email": "madina.zhaksybekova57@gmail.com",
+    "phone": "+77085624975",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Беков",
+    "email": "nurlan.bekov58@gmail.com",
+    "phone": "+77075784983",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Смагулов",
+    "email": "ruslan.smagulov59@gmail.com",
+    "phone": "+77023292025",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova60@gmail.com",
+    "phone": "+77765601910",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Сейткали",
+    "email": "arman.seitkali61@gmail.com",
+    "phone": "+77773069326",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova62@gmail.com",
+    "phone": "+77715636244",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova63@gmail.com",
+    "phone": "+77083550219",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Нурмагамбетов",
+    "email": "erzhan.nurmagambetov64@gmail.com",
+    "phone": "+77479461627",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ахметов",
+    "email": "erzhan.ahmetov65@gmail.com",
+    "phone": "+77077255998",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ахметова",
+    "email": "gulnar.ahmetova66@gmail.com",
+    "phone": "+77028738575",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Сейткалиа",
+    "email": "aruzhan.seitkalia67@gmail.com",
+    "phone": "+77474154537",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali68@gmail.com",
+    "phone": "+77085172476",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov69@gmail.com",
+    "phone": "+77772862673",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Смагулова",
+    "email": "nazerke.smagulova70@gmail.com",
+    "phone": "+77064720777",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov71@gmail.com",
+    "phone": "+77715676598",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova72@gmail.com",
+    "phone": "+77072705887",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali73@gmail.com",
+    "phone": "+77026414772",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Касымов",
+    "email": "arman.kasymov74@gmail.com",
+    "phone": "+77056699494",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Смагулова",
+    "email": "nazerke.smagulova75@gmail.com",
+    "phone": "+77006102943",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov76@gmail.com",
+    "phone": "+77062327098",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova77@gmail.com",
+    "phone": "+77781240804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov78@gmail.com",
+    "phone": "+77075426573",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova79@gmail.com",
+    "phone": "+77471235159",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Бекова",
+    "email": "aruzhan.bekova80@gmail.com",
+    "phone": "+77478015242",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia81@gmail.com",
+    "phone": "+77473735306",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova82@gmail.com",
+    "phone": "+77762171003",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov83@gmail.com",
+    "phone": "+77023558374",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Жақсыбеков",
+    "email": "askar.zhaksybekov84@gmail.com",
+    "phone": "+77083760116",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Бекова",
+    "email": "nazerke.bekova85@gmail.com",
+    "phone": "+77712192158",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Омарова",
+    "email": "nazerke.omarova86@gmail.com",
+    "phone": "+77479248685",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov87@gmail.com",
+    "phone": "+77781775676",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ахметов",
+    "email": "ruslan.ahmetov88@gmail.com",
+    "phone": "+77479799702",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Нурмагамбетова",
+    "email": "gulnar.nurmagambetova89@gmail.com",
+    "phone": "+77059590931",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Жақсыбеков",
+    "email": "serik.zhaksybekov90@gmail.com",
+    "phone": "+77474186726",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov91@gmail.com",
+    "phone": "+77074410501",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ахметов",
+    "email": "aidar.ahmetov92@gmail.com",
+    "phone": "+77763142203",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Смагулова",
+    "email": "lazzat.smagulova93@gmail.com",
+    "phone": "+77774867723",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov94@gmail.com",
+    "phone": "+77767736626",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov95@gmail.com",
+    "phone": "+77471687734",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Касымова",
+    "email": "ainur.kasymova96@gmail.com",
+    "phone": "+77752793782",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Жақсыбеков",
+    "email": "serik.zhaksybekov97@gmail.com",
+    "phone": "+77051014338",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Беков",
+    "email": "serik.bekov98@gmail.com",
+    "phone": "+77074135840",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Жақсыбеков",
+    "email": "nurlan.zhaksybekov99@gmail.com",
+    "phone": "+77055459675",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov100@gmail.com",
+    "phone": "+77061813159",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Жақсыбеков",
+    "email": "ruslan.zhaksybekov101@gmail.com",
+    "phone": "+77774463661",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali102@gmail.com",
+    "phone": "+77015282536",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov103@gmail.com",
+    "phone": "+77011397670",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Сейткали",
+    "email": "arman.seitkali104@gmail.com",
+    "phone": "+77757917025",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ермекова",
+    "email": "gulnar.ermekova105@gmail.com",
+    "phone": "+77776257370",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali106@gmail.com",
+    "phone": "+77762057172",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ахметова",
+    "email": "nazerke.ahmetova107@gmail.com",
+    "phone": "+77776961447",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov108@gmail.com",
+    "phone": "+77714589893",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov109@gmail.com",
+    "phone": "+77026818693",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Касымова",
+    "email": "madina.kasymova110@gmail.com",
+    "phone": "+77712371348",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Омаров",
+    "email": "aidar.omarov111@gmail.com",
+    "phone": "+77478872434",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ахметов",
+    "email": "nurlan.ahmetov112@gmail.com",
+    "phone": "+77021775537",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov113@gmail.com",
+    "phone": "+77005963922",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova114@gmail.com",
+    "phone": "+77051211504",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ахметов",
+    "email": "daniyar.ahmetov115@gmail.com",
+    "phone": "+77769393944",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Жақсыбекова",
+    "email": "zhanar.zhaksybekova116@gmail.com",
+    "phone": "+77768638767",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali117@gmail.com",
+    "phone": "+77066398393",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov118@gmail.com",
+    "phone": "+77006112064",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova119@gmail.com",
+    "phone": "+77014675177",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov120@gmail.com",
+    "phone": "+77058969080",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Нурмагамбетов",
+    "email": "serik.nurmagambetov121@gmail.com",
+    "phone": "+77072744067",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov122@gmail.com",
+    "phone": "+77009108225",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov123@gmail.com",
+    "phone": "+77001891054",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova124@gmail.com",
+    "phone": "+77001692765",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova125@gmail.com",
+    "phone": "+77019820975",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Жақсыбеков",
+    "email": "bauyrzhan.zhaksybekov126@gmail.com",
+    "phone": "+77025215517",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Касымов",
+    "email": "arman.kasymov127@gmail.com",
+    "phone": "+77011805084",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov128@gmail.com",
+    "phone": "+77767673475",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova129@gmail.com",
+    "phone": "+77021025900",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov130@gmail.com",
+    "phone": "+77017582732",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Касымов",
+    "email": "ruslan.kasymov131@gmail.com",
+    "phone": "+77012692408",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Бекова",
+    "email": "lazzat.bekova132@gmail.com",
+    "phone": "+77751812960",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova133@gmail.com",
+    "phone": "+77774407443",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov134@gmail.com",
+    "phone": "+77755854320",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova135@gmail.com",
+    "phone": "+77021315143",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Сейткалиа",
+    "email": "dina.seitkalia136@gmail.com",
+    "phone": "+77786594185",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ахметов",
+    "email": "ruslan.ahmetov137@gmail.com",
+    "phone": "+77782241231",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova138@gmail.com",
+    "phone": "+77759029314",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Нурмагамбетов",
+    "email": "daniyar.nurmagambetov139@gmail.com",
+    "phone": "+77074515648",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova140@gmail.com",
+    "phone": "+77474842908",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov141@gmail.com",
+    "phone": "+77786760077",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova142@gmail.com",
+    "phone": "+77081870491",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova143@gmail.com",
+    "phone": "+77778192745",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov144@gmail.com",
+    "phone": "+77058424515",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Касымов",
+    "email": "bauyrzhan.kasymov145@gmail.com",
+    "phone": "+77477894095",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali146@gmail.com",
+    "phone": "+77476045878",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ахметова",
+    "email": "gulnar.ahmetova147@gmail.com",
+    "phone": "+77778985222",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov148@gmail.com",
+    "phone": "+77052727016",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Жақсыбекова",
+    "email": "zhanar.zhaksybekova149@gmail.com",
+    "phone": "+77785800798",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov150@gmail.com",
+    "phone": "+77777506794",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali151@gmail.com",
+    "phone": "+77072513463",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov152@gmail.com",
+    "phone": "+77782926267",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Жақсыбеков",
+    "email": "askar.zhaksybekov153@gmail.com",
+    "phone": "+77019506039",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ермеков",
+    "email": "bauyrzhan.ermekov154@gmail.com",
+    "phone": "+77471686703",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova155@gmail.com",
+    "phone": "+77089305032",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Нурмагамбетов",
+    "email": "serik.nurmagambetov156@gmail.com",
+    "phone": "+77055495361",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova157@gmail.com",
+    "phone": "+77016896017",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova158@gmail.com",
+    "phone": "+77009475307",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Бекова",
+    "email": "aruzhan.bekova159@gmail.com",
+    "phone": "+77014596518",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov160@gmail.com",
+    "phone": "+77713627404",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova161@gmail.com",
+    "phone": "+77014118021",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ермеков",
+    "email": "aidar.ermekov162@gmail.com",
+    "phone": "+77056998045",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ахметова",
+    "email": "ainur.ahmetova163@gmail.com",
+    "phone": "+77479163494",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Жақсыбеков",
+    "email": "nurlan.zhaksybekov164@gmail.com",
+    "phone": "+77078547482",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov165@gmail.com",
+    "phone": "+77028157429",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov166@gmail.com",
+    "phone": "+77787770478",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova167@gmail.com",
+    "phone": "+77078967713",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Беков",
+    "email": "daniyar.bekov168@gmail.com",
+    "phone": "+77787937244",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova169@gmail.com",
+    "phone": "+77478170562",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Беков",
+    "email": "aidar.bekov170@gmail.com",
+    "phone": "+77074787284",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Нурмагамбетов",
+    "email": "daniyar.nurmagambetov171@gmail.com",
+    "phone": "+77085220726",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Касымов",
+    "email": "aidar.kasymov172@gmail.com",
+    "phone": "+77765574096",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Беков",
+    "email": "serik.bekov173@gmail.com",
+    "phone": "+77474188583",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov174@gmail.com",
+    "phone": "+77081189634",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ахметова",
+    "email": "ainur.ahmetova175@gmail.com",
+    "phone": "+77065433046",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Касымов",
+    "email": "daniyar.kasymov176@gmail.com",
+    "phone": "+77087423198",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov177@gmail.com",
+    "phone": "+77014796950",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ермеков",
+    "email": "daniyar.ermekov178@gmail.com",
+    "phone": "+77022459597",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov179@gmail.com",
+    "phone": "+77776020149",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali180@gmail.com",
+    "phone": "+77718823018",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Нурмагамбетова",
+    "email": "nazerke.nurmagambetova181@gmail.com",
+    "phone": "+77088354017",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ахметов",
+    "email": "erzhan.ahmetov182@gmail.com",
+    "phone": "+77028652912",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Жақсыбеков",
+    "email": "marat.zhaksybekov183@gmail.com",
+    "phone": "+77058842385",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov184@gmail.com",
+    "phone": "+77075104328",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova185@gmail.com",
+    "phone": "+77057930211",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ахметова",
+    "email": "ainur.ahmetova186@gmail.com",
+    "phone": "+77776296965",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova187@gmail.com",
+    "phone": "+77477927906",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ермеков",
+    "email": "ruslan.ermekov188@gmail.com",
+    "phone": "+77786920552",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov189@gmail.com",
+    "phone": "+77075176231",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov190@gmail.com",
+    "phone": "+77005486588",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Касымов",
+    "email": "serik.kasymov191@gmail.com",
+    "phone": "+77019203540",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova192@gmail.com",
+    "phone": "+77789172898",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova193@gmail.com",
+    "phone": "+77784905258",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov194@gmail.com",
+    "phone": "+77475261841",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov195@gmail.com",
+    "phone": "+77754636393",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov196@gmail.com",
+    "phone": "+77761618960",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova197@gmail.com",
+    "phone": "+77026190855",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova198@gmail.com",
+    "phone": "+77003565076",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova199@gmail.com",
+    "phone": "+77784355354",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova200@gmail.com",
+    "phone": "+77058053782",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Смагулов",
+    "email": "askar.smagulov201@gmail.com",
+    "phone": "+77712890731",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ахметова",
+    "email": "ainur.ahmetova202@gmail.com",
+    "phone": "+77714241631",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Омарова",
+    "email": "gulnar.omarova203@gmail.com",
+    "phone": "+77085533586",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Сейткалиа",
+    "email": "zhanar.seitkalia204@gmail.com",
+    "phone": "+77068745968",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Сейткали",
+    "email": "erzhan.seitkali205@gmail.com",
+    "phone": "+77711453168",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova206@gmail.com",
+    "phone": "+77773386034",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova207@gmail.com",
+    "phone": "+77772753751",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova208@gmail.com",
+    "phone": "+77053999241",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Сейткалиа",
+    "email": "lazzat.seitkalia209@gmail.com",
+    "phone": "+77766519345",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov210@gmail.com",
+    "phone": "+77074082185",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Нурмагамбетов",
+    "email": "erzhan.nurmagambetov211@gmail.com",
+    "phone": "+77076315745",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Касымов",
+    "email": "nurlan.kasymov212@gmail.com",
+    "phone": "+77788689626",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Сейткалиа",
+    "email": "madina.seitkalia213@gmail.com",
+    "phone": "+77071877939",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Жақсыбеков",
+    "email": "bauyrzhan.zhaksybekov214@gmail.com",
+    "phone": "+77069146430",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova215@gmail.com",
+    "phone": "+77051710333",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Касымов",
+    "email": "bauyrzhan.kasymov216@gmail.com",
+    "phone": "+77761416637",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ермекова",
+    "email": "dina.ermekova217@gmail.com",
+    "phone": "+77718100415",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Жақсыбекова",
+    "email": "gulnar.zhaksybekova218@gmail.com",
+    "phone": "+77713746032",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Сейткали",
+    "email": "askar.seitkali219@gmail.com",
+    "phone": "+77767924817",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova220@gmail.com",
+    "phone": "+77764730804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Тлеубергенов",
+    "email": "askar.tleubergenov221@gmail.com",
+    "phone": "+77784275072",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Тлеубергенов",
+    "email": "marat.tleubergenov222@gmail.com",
+    "phone": "+77068710912",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia223@gmail.com",
+    "phone": "+77052127360",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Сейткалиа",
+    "email": "aruzhan.seitkalia224@gmail.com",
+    "phone": "+77762612044",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova225@gmail.com",
+    "phone": "+77713373038",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Беков",
+    "email": "arman.bekov226@gmail.com",
+    "phone": "+77083731518",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova227@gmail.com",
+    "phone": "+77765785265",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Жақсыбеков",
+    "email": "nurlan.zhaksybekov228@gmail.com",
+    "phone": "+77056066293",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali229@gmail.com",
+    "phone": "+77774573953",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov230@gmail.com",
+    "phone": "+77479304470",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova231@gmail.com",
+    "phone": "+77767344194",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov232@gmail.com",
+    "phone": "+77072599498",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov233@gmail.com",
+    "phone": "+77055023140",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova234@gmail.com",
+    "phone": "+77769499496",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov235@gmail.com",
+    "phone": "+77068147132",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov236@gmail.com",
+    "phone": "+77756112412",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Касымов",
+    "email": "serik.kasymov237@gmail.com",
+    "phone": "+77773496999",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova238@gmail.com",
+    "phone": "+77781698971",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Тлеубергенов",
+    "email": "bauyrzhan.tleubergenov239@gmail.com",
+    "phone": "+77765287374",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Жақсыбекова",
+    "email": "nazerke.zhaksybekova240@gmail.com",
+    "phone": "+77782368966",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Тлеубергенова",
+    "email": "dina.tleubergenova241@gmail.com",
+    "phone": "+77077792134",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov242@gmail.com",
+    "phone": "+77478881630",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Омарова",
+    "email": "gulnar.omarova243@gmail.com",
+    "phone": "+77019013542",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Омарова",
+    "email": "madina.omarova244@gmail.com",
+    "phone": "+77476374508",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Омарова",
+    "email": "madina.omarova245@gmail.com",
+    "phone": "+77056721924",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova246@gmail.com",
+    "phone": "+77014718272",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Нурмагамбетов",
+    "email": "marat.nurmagambetov247@gmail.com",
+    "phone": "+77759774190",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov248@gmail.com",
+    "phone": "+77026838680",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova249@gmail.com",
+    "phone": "+77763192811",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova250@gmail.com",
+    "phone": "+77004816957",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ахметов",
+    "email": "nurlan.ahmetov251@gmail.com",
+    "phone": "+77063475134",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov252@gmail.com",
+    "phone": "+77069288535",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Омарова",
+    "email": "nazerke.omarova253@gmail.com",
+    "phone": "+77025162340",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova254@gmail.com",
+    "phone": "+77024236987",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova255@gmail.com",
+    "phone": "+77019121878",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov256@gmail.com",
+    "phone": "+77069825026",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov257@gmail.com",
+    "phone": "+77786742954",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Смагулов",
+    "email": "serik.smagulov258@gmail.com",
+    "phone": "+77022996214",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Касымов",
+    "email": "nurlan.kasymov259@gmail.com",
+    "phone": "+77013218427",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ермеков",
+    "email": "daniyar.ermekov260@gmail.com",
+    "phone": "+77081029491",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov261@gmail.com",
+    "phone": "+77052340634",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Сейткалиа",
+    "email": "dina.seitkalia262@gmail.com",
+    "phone": "+77074457516",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova263@gmail.com",
+    "phone": "+77001354224",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Сейткалиа",
+    "email": "lazzat.seitkalia264@gmail.com",
+    "phone": "+77024754433",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova265@gmail.com",
+    "phone": "+77783944508",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Жақсыбекова",
+    "email": "aigul.zhaksybekova266@gmail.com",
+    "phone": "+77053276173",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Сейткалиа",
+    "email": "lazzat.seitkalia267@gmail.com",
+    "phone": "+77779833476",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova268@gmail.com",
+    "phone": "+77078082350",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ермеков",
+    "email": "bauyrzhan.ermekov269@gmail.com",
+    "phone": "+77001670363",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Бекова",
+    "email": "saltanat.bekova270@gmail.com",
+    "phone": "+77053515628",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Тлеубергенова",
+    "email": "aigul.tleubergenova271@gmail.com",
+    "phone": "+77057449232",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova272@gmail.com",
+    "phone": "+77787231001",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov273@gmail.com",
+    "phone": "+77072569156",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov274@gmail.com",
+    "phone": "+77472590798",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov275@gmail.com",
+    "phone": "+77477026669",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Сейткали",
+    "email": "marat.seitkali276@gmail.com",
+    "phone": "+77766656728",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova277@gmail.com",
+    "phone": "+77769644940",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova278@gmail.com",
+    "phone": "+77765237462",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova279@gmail.com",
+    "phone": "+77085641817",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Касымова",
+    "email": "gulnar.kasymova280@gmail.com",
+    "phone": "+77087613786",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov281@gmail.com",
+    "phone": "+77753090576",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov282@gmail.com",
+    "phone": "+77786748445",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov283@gmail.com",
+    "phone": "+77077614437",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov284@gmail.com",
+    "phone": "+77053337928",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova285@gmail.com",
+    "phone": "+77755206964",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov286@gmail.com",
+    "phone": "+77069115855",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova287@gmail.com",
+    "phone": "+77777230402",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova288@gmail.com",
+    "phone": "+77086415369",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Беков",
+    "email": "serik.bekov289@gmail.com",
+    "phone": "+77002452314",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Сейткалиа",
+    "email": "zhanar.seitkalia290@gmail.com",
+    "phone": "+77474011814",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Касымова",
+    "email": "madina.kasymova291@gmail.com",
+    "phone": "+77471799970",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova292@gmail.com",
+    "phone": "+77007167349",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Омаров",
+    "email": "marat.omarov293@gmail.com",
+    "phone": "+77021557570",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ермекова",
+    "email": "lazzat.ermekova294@gmail.com",
+    "phone": "+77056568596",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Беков",
+    "email": "daniyar.bekov295@gmail.com",
+    "phone": "+77784569857",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova296@gmail.com",
+    "phone": "+77056173008",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov297@gmail.com",
+    "phone": "+77053478385",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova298@gmail.com",
+    "phone": "+77475468110",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova299@gmail.com",
+    "phone": "+77759181330",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova300@gmail.com",
+    "phone": "+77763416804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova301@gmail.com",
+    "phone": "+77055062847",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Жақсыбеков",
+    "email": "bauyrzhan.zhaksybekov302@gmail.com",
+    "phone": "+77717975206",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov303@gmail.com",
+    "phone": "+77081772872",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov304@gmail.com",
+    "phone": "+77072560433",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova305@gmail.com",
+    "phone": "+77015624742",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova306@gmail.com",
+    "phone": "+77786693015",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova307@gmail.com",
+    "phone": "+77084072344",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Беков",
+    "email": "daniyar.bekov308@gmail.com",
+    "phone": "+77087551162",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Нурмагамбетова",
+    "email": "gulnar.nurmagambetova309@gmail.com",
+    "phone": "+77078117834",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov310@gmail.com",
+    "phone": "+77025950866",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov311@gmail.com",
+    "phone": "+77059641290",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Тлеубергенова",
+    "email": "dina.tleubergenova312@gmail.com",
+    "phone": "+77015048126",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov313@gmail.com",
+    "phone": "+77087666258",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov314@gmail.com",
+    "phone": "+77715454361",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova315@gmail.com",
+    "phone": "+77764090276",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Смагулов",
+    "email": "arman.smagulov316@gmail.com",
+    "phone": "+77075800376",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov317@gmail.com",
+    "phone": "+77055484160",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Нурмагамбетов",
+    "email": "nurlan.nurmagambetov318@gmail.com",
+    "phone": "+77074978488",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov319@gmail.com",
+    "phone": "+77015420919",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Нурмагамбетова",
+    "email": "madina.nurmagambetova320@gmail.com",
+    "phone": "+77056435113",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Касымова",
+    "email": "dina.kasymova321@gmail.com",
+    "phone": "+77021457248",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ермеков",
+    "email": "ruslan.ermekov322@gmail.com",
+    "phone": "+77476442818",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov323@gmail.com",
+    "phone": "+77074363959",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov324@gmail.com",
+    "phone": "+77057039719",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ахметов",
+    "email": "aidar.ahmetov325@gmail.com",
+    "phone": "+77477975866",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov326@gmail.com",
+    "phone": "+77077389738",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov327@gmail.com",
+    "phone": "+77057019189",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ахметова",
+    "email": "aruzhan.ahmetova328@gmail.com",
+    "phone": "+77757270984",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova329@gmail.com",
+    "phone": "+77775105782",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Касымова",
+    "email": "madina.kasymova330@gmail.com",
+    "phone": "+77065987158",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov331@gmail.com",
+    "phone": "+77766965304",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov332@gmail.com",
+    "phone": "+77789828945",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova333@gmail.com",
+    "phone": "+77005666593",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Омарова",
+    "email": "gulnar.omarova334@gmail.com",
+    "phone": "+77089844327",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Жақсыбекова",
+    "email": "nazerke.zhaksybekova335@gmail.com",
+    "phone": "+77715749804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova336@gmail.com",
+    "phone": "+77023513201",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov337@gmail.com",
+    "phone": "+77064088759",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ермеков",
+    "email": "ruslan.ermekov338@gmail.com",
+    "phone": "+77065302678",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Беков",
+    "email": "askar.bekov339@gmail.com",
+    "phone": "+77752743425",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova340@gmail.com",
+    "phone": "+77078824960",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov341@gmail.com",
+    "phone": "+77072535351",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov342@gmail.com",
+    "phone": "+77768095066",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Беков",
+    "email": "bauyrzhan.bekov343@gmail.com",
+    "phone": "+77083695279",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova344@gmail.com",
+    "phone": "+77758704182",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova345@gmail.com",
+    "phone": "+77081878650",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov346@gmail.com",
+    "phone": "+77785124598",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov347@gmail.com",
+    "phone": "+77065170758",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov348@gmail.com",
+    "phone": "+77474547214",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Смагулов",
+    "email": "askar.smagulov349@gmail.com",
+    "phone": "+77772344085",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov350@gmail.com",
+    "phone": "+77756346847",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Омаров",
+    "email": "serik.omarov351@gmail.com",
+    "phone": "+77005244264",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova352@gmail.com",
+    "phone": "+77783775014",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Омарова",
+    "email": "aigul.omarova353@gmail.com",
+    "phone": "+77029672836",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali354@gmail.com",
+    "phone": "+77017740491",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ахметов",
+    "email": "aidar.ahmetov355@gmail.com",
+    "phone": "+77082501488",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova356@gmail.com",
+    "phone": "+77017184400",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Смагулов",
+    "email": "nurlan.smagulov357@gmail.com",
+    "phone": "+77066590251",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova358@gmail.com",
+    "phone": "+77778338112",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova359@gmail.com",
+    "phone": "+77765668122",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov360@gmail.com",
+    "phone": "+77476865565",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova361@gmail.com",
+    "phone": "+77029590649",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Жақсыбекова",
+    "email": "madina.zhaksybekova362@gmail.com",
+    "phone": "+77778854996",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov363@gmail.com",
+    "phone": "+77006709254",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Смагулов",
+    "email": "bauyrzhan.smagulov364@gmail.com",
+    "phone": "+77767889138",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova365@gmail.com",
+    "phone": "+77018354303",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov366@gmail.com",
+    "phone": "+77753357083",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov367@gmail.com",
+    "phone": "+77026624481",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova368@gmail.com",
+    "phone": "+77787703427",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov369@gmail.com",
+    "phone": "+77061859367",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ахметов",
+    "email": "ruslan.ahmetov370@gmail.com",
+    "phone": "+77783484402",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov371@gmail.com",
+    "phone": "+77472811353",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Нурмагамбетов",
+    "email": "erzhan.nurmagambetov372@gmail.com",
+    "phone": "+77763518496",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Беков",
+    "email": "arman.bekov373@gmail.com",
+    "phone": "+77026933150",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Сейткалиа",
+    "email": "aigul.seitkalia374@gmail.com",
+    "phone": "+77087179614",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Нурмагамбетова",
+    "email": "zhanar.nurmagambetova375@gmail.com",
+    "phone": "+77764136916",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Жақсыбекова",
+    "email": "madina.zhaksybekova376@gmail.com",
+    "phone": "+77767296281",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Бекова",
+    "email": "aigul.bekova377@gmail.com",
+    "phone": "+77773478589",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov378@gmail.com",
+    "phone": "+77021822933",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Смагулова",
+    "email": "saltanat.smagulova379@gmail.com",
+    "phone": "+77768210314",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova380@gmail.com",
+    "phone": "+77084780153",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov381@gmail.com",
+    "phone": "+77064531085",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Смагулов",
+    "email": "askar.smagulov382@gmail.com",
+    "phone": "+77751542912",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Жақсыбеков",
+    "email": "marat.zhaksybekov383@gmail.com",
+    "phone": "+77069696421",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova384@gmail.com",
+    "phone": "+77475089284",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova385@gmail.com",
+    "phone": "+77752523489",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova386@gmail.com",
+    "phone": "+77056783629",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Нурмагамбетов",
+    "email": "daniyar.nurmagambetov387@gmail.com",
+    "phone": "+77714105540",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova388@gmail.com",
+    "phone": "+77755143695",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova389@gmail.com",
+    "phone": "+77083139962",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Бекова",
+    "email": "dina.bekova390@gmail.com",
+    "phone": "+77474868679",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Касымов",
+    "email": "nurlan.kasymov391@gmail.com",
+    "phone": "+77785447941",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Нурмагамбетова",
+    "email": "dina.nurmagambetova392@gmail.com",
+    "phone": "+77029548134",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova393@gmail.com",
+    "phone": "+77086988267",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova394@gmail.com",
+    "phone": "+77775624104",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova395@gmail.com",
+    "phone": "+77021296117",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Касымова",
+    "email": "dina.kasymova396@gmail.com",
+    "phone": "+77764791946",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Жақсыбеков",
+    "email": "askar.zhaksybekov397@gmail.com",
+    "phone": "+77782497617",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova398@gmail.com",
+    "phone": "+77087058874",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov399@gmail.com",
+    "phone": "+77777945826",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Нурмагамбетов",
+    "email": "askar.nurmagambetov400@gmail.com",
+    "phone": "+77088152874",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova401@gmail.com",
+    "phone": "+77753713151",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Тлеубергенов",
+    "email": "marat.tleubergenov402@gmail.com",
+    "phone": "+77787967284",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Бекова",
+    "email": "dina.bekova403@gmail.com",
+    "phone": "+77009447126",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov404@gmail.com",
+    "phone": "+77084160568",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov405@gmail.com",
+    "phone": "+77754730919",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova406@gmail.com",
+    "phone": "+77479144250",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova407@gmail.com",
+    "phone": "+77057367817",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov408@gmail.com",
+    "phone": "+77788542926",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova409@gmail.com",
+    "phone": "+77774725677",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova410@gmail.com",
+    "phone": "+77767512500",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov411@gmail.com",
+    "phone": "+77789662833",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Жақсыбекова",
+    "email": "aigul.zhaksybekova412@gmail.com",
+    "phone": "+77088157544",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Смагулов",
+    "email": "bauyrzhan.smagulov413@gmail.com",
+    "phone": "+77029786773",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova414@gmail.com",
+    "phone": "+77475808282",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova415@gmail.com",
+    "phone": "+77004430454",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova416@gmail.com",
+    "phone": "+77007903283",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova417@gmail.com",
+    "phone": "+77029798145",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova418@gmail.com",
+    "phone": "+77069876934",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ермекова",
+    "email": "zhanar.ermekova419@gmail.com",
+    "phone": "+77474007589",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ахметова",
+    "email": "saltanat.ahmetova420@gmail.com",
+    "phone": "+77023866955",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova421@gmail.com",
+    "phone": "+77085836669",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova422@gmail.com",
+    "phone": "+77051610516",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Тлеубергенова",
+    "email": "aigul.tleubergenova423@gmail.com",
+    "phone": "+77052089893",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov424@gmail.com",
+    "phone": "+77779880323",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ермекова",
+    "email": "zhanar.ermekova425@gmail.com",
+    "phone": "+77056973442",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Омарова",
+    "email": "madina.omarova426@gmail.com",
+    "phone": "+77005885633",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov427@gmail.com",
+    "phone": "+77024178495",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Жақсыбекова",
+    "email": "gulnar.zhaksybekova428@gmail.com",
+    "phone": "+77012182825",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Нурмагамбетов",
+    "email": "nurlan.nurmagambetov429@gmail.com",
+    "phone": "+77475746777",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova430@gmail.com",
+    "phone": "+77028137138",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ермеков",
+    "email": "marat.ermekov431@gmail.com",
+    "phone": "+77059721186",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov432@gmail.com",
+    "phone": "+77778052489",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Нурмагамбетов",
+    "email": "bauyrzhan.nurmagambetov433@gmail.com",
+    "phone": "+77788106268",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov434@gmail.com",
+    "phone": "+77718512261",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Касымов",
+    "email": "arman.kasymov435@gmail.com",
+    "phone": "+77063292989",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova436@gmail.com",
+    "phone": "+77075779439",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Омарова",
+    "email": "ainur.omarova437@gmail.com",
+    "phone": "+77006573076",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Смагулов",
+    "email": "ruslan.smagulov438@gmail.com",
+    "phone": "+77085504956",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov439@gmail.com",
+    "phone": "+77053967891",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ахметова",
+    "email": "saltanat.ahmetova440@gmail.com",
+    "phone": "+77064506062",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ермекова",
+    "email": "zhanar.ermekova441@gmail.com",
+    "phone": "+77061614522",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Смагулов",
+    "email": "serik.smagulov442@gmail.com",
+    "phone": "+77472881566",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ахметов",
+    "email": "aidar.ahmetov443@gmail.com",
+    "phone": "+77074691574",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova444@gmail.com",
+    "phone": "+77002990459",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova445@gmail.com",
+    "phone": "+77764059049",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov446@gmail.com",
+    "phone": "+77081044974",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Нурмагамбетов",
+    "email": "daniyar.nurmagambetov447@gmail.com",
+    "phone": "+77779140560",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Сейткалиа",
+    "email": "aruzhan.seitkalia448@gmail.com",
+    "phone": "+77052788221",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov449@gmail.com",
+    "phone": "+77052089376",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov450@gmail.com",
+    "phone": "+77029546986",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov451@gmail.com",
+    "phone": "+77015100841",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Жақсыбеков",
+    "email": "serik.zhaksybekov452@gmail.com",
+    "phone": "+77473209402",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov453@gmail.com",
+    "phone": "+77009564716",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Омаров",
+    "email": "nurlan.omarov454@gmail.com",
+    "phone": "+77773063435",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova455@gmail.com",
+    "phone": "+77029429990",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov456@gmail.com",
+    "phone": "+77761869606",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov457@gmail.com",
+    "phone": "+77059630787",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov458@gmail.com",
+    "phone": "+77471654506",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov459@gmail.com",
+    "phone": "+77019090188",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Жақсыбекова",
+    "email": "saltanat.zhaksybekova460@gmail.com",
+    "phone": "+77016024360",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova461@gmail.com",
+    "phone": "+77754647060",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Беков",
+    "email": "serik.bekov462@gmail.com",
+    "phone": "+77773609146",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Касымова",
+    "email": "saltanat.kasymova463@gmail.com",
+    "phone": "+77765041213",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov464@gmail.com",
+    "phone": "+77776016409",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali465@gmail.com",
+    "phone": "+77026136412",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Нурмагамбетов",
+    "email": "bauyrzhan.nurmagambetov466@gmail.com",
+    "phone": "+77022428958",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Смагулова",
+    "email": "lazzat.smagulova467@gmail.com",
+    "phone": "+77757083495",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov468@gmail.com",
+    "phone": "+77008582115",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova469@gmail.com",
+    "phone": "+77069238475",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Смагулов",
+    "email": "marat.smagulov470@gmail.com",
+    "phone": "+77005250047",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova471@gmail.com",
+    "phone": "+77772378503",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova472@gmail.com",
+    "phone": "+77767424253",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Беков",
+    "email": "arman.bekov473@gmail.com",
+    "phone": "+77078397830",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov474@gmail.com",
+    "phone": "+77081905170",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov475@gmail.com",
+    "phone": "+77751181122",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ермеков",
+    "email": "askar.ermekov476@gmail.com",
+    "phone": "+77064760664",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova477@gmail.com",
+    "phone": "+77718822237",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Сейткали",
+    "email": "arman.seitkali478@gmail.com",
+    "phone": "+77027758038",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova479@gmail.com",
+    "phone": "+77084611920",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov480@gmail.com",
+    "phone": "+77083107915",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov481@gmail.com",
+    "phone": "+77061417489",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Касымова",
+    "email": "lazzat.kasymova482@gmail.com",
+    "phone": "+77776312694",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova483@gmail.com",
+    "phone": "+77027175147",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova484@gmail.com",
+    "phone": "+77758133395",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov485@gmail.com",
+    "phone": "+77775064110",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova486@gmail.com",
+    "phone": "+77003004134",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova487@gmail.com",
+    "phone": "+77776499891",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Нурмагамбетова",
+    "email": "nazerke.nurmagambetova488@gmail.com",
+    "phone": "+77771027596",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova489@gmail.com",
+    "phone": "+77787423186",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov490@gmail.com",
+    "phone": "+77002170756",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ахметова",
+    "email": "gulnar.ahmetova491@gmail.com",
+    "phone": "+77019537264",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova492@gmail.com",
+    "phone": "+77025751858",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova493@gmail.com",
+    "phone": "+77785191414",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Сейткали",
+    "email": "askar.seitkali494@gmail.com",
+    "phone": "+77757810760",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova495@gmail.com",
+    "phone": "+77711920326",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova496@gmail.com",
+    "phone": "+77051710082",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova497@gmail.com",
+    "phone": "+77479416433",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova498@gmail.com",
+    "phone": "+77062462618",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova499@gmail.com",
+    "phone": "+77066408323",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov500@gmail.com",
+    "phone": "+77064995476",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova501@gmail.com",
+    "phone": "+77026421978",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov502@gmail.com",
+    "phone": "+77069717830",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Касымова",
+    "email": "saltanat.kasymova503@gmail.com",
+    "phone": "+77076803204",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov504@gmail.com",
+    "phone": "+77755210712",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ермекова",
+    "email": "aruzhan.ermekova505@gmail.com",
+    "phone": "+77087607563",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Жақсыбекова",
+    "email": "madina.zhaksybekova506@gmail.com",
+    "phone": "+77786744192",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Смагулов",
+    "email": "arman.smagulov507@gmail.com",
+    "phone": "+77774867030",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova508@gmail.com",
+    "phone": "+77769218100",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova509@gmail.com",
+    "phone": "+77772870488",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova510@gmail.com",
+    "phone": "+77716588485",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali511@gmail.com",
+    "phone": "+77052697655",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova512@gmail.com",
+    "phone": "+77003671843",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Жақсыбеков",
+    "email": "marat.zhaksybekov513@gmail.com",
+    "phone": "+77072156886",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov514@gmail.com",
+    "phone": "+77717246100",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Жақсыбеков",
+    "email": "marat.zhaksybekov515@gmail.com",
+    "phone": "+77758456727",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova516@gmail.com",
+    "phone": "+77018531388",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov517@gmail.com",
+    "phone": "+77053997395",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov518@gmail.com",
+    "phone": "+77776171470",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ермекова",
+    "email": "lazzat.ermekova519@gmail.com",
+    "phone": "+77711555767",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali520@gmail.com",
+    "phone": "+77077290242",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova521@gmail.com",
+    "phone": "+77062596224",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova522@gmail.com",
+    "phone": "+77715041381",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali523@gmail.com",
+    "phone": "+77765502300",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova524@gmail.com",
+    "phone": "+77056807342",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova525@gmail.com",
+    "phone": "+77076306273",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Бекова",
+    "email": "lazzat.bekova526@gmail.com",
+    "phone": "+77084013026",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova527@gmail.com",
+    "phone": "+77776389574",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Бекова",
+    "email": "madina.bekova528@gmail.com",
+    "phone": "+77765858380",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova529@gmail.com",
+    "phone": "+77089089017",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov530@gmail.com",
+    "phone": "+77764325604",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Тлеубергенова",
+    "email": "dina.tleubergenova531@gmail.com",
+    "phone": "+77084779262",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ермеков",
+    "email": "askar.ermekov532@gmail.com",
+    "phone": "+77067178236",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova533@gmail.com",
+    "phone": "+77763749559",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ермеков",
+    "email": "aidar.ermekov534@gmail.com",
+    "phone": "+77078600203",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ахметова",
+    "email": "nazerke.ahmetova535@gmail.com",
+    "phone": "+77088383448",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Нурмагамбетов",
+    "email": "erzhan.nurmagambetov536@gmail.com",
+    "phone": "+77064491774",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov537@gmail.com",
+    "phone": "+77063349963",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali538@gmail.com",
+    "phone": "+77759749406",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov539@gmail.com",
+    "phone": "+77077654313",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov540@gmail.com",
+    "phone": "+77773551371",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova541@gmail.com",
+    "phone": "+77082942249",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Беков",
+    "email": "daniyar.bekov542@gmail.com",
+    "phone": "+77017971559",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Касымова",
+    "email": "dina.kasymova543@gmail.com",
+    "phone": "+77772007625",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova544@gmail.com",
+    "phone": "+77017769884",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova545@gmail.com",
+    "phone": "+77022367115",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova546@gmail.com",
+    "phone": "+77784453427",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ермекова",
+    "email": "dina.ermekova547@gmail.com",
+    "phone": "+77082153577",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova548@gmail.com",
+    "phone": "+77065966966",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ахметова",
+    "email": "aruzhan.ahmetova549@gmail.com",
+    "phone": "+77068871967",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Смагулов",
+    "email": "bauyrzhan.smagulov550@gmail.com",
+    "phone": "+77759976308",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Сейткалиа",
+    "email": "zhanar.seitkalia551@gmail.com",
+    "phone": "+77083737129",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova552@gmail.com",
+    "phone": "+77075895252",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova553@gmail.com",
+    "phone": "+77079575184",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova554@gmail.com",
+    "phone": "+77758550540",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova555@gmail.com",
+    "phone": "+77052756202",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Касымова",
+    "email": "ainur.kasymova556@gmail.com",
+    "phone": "+77773752809",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova557@gmail.com",
+    "phone": "+77773766131",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov558@gmail.com",
+    "phone": "+77014471940",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova559@gmail.com",
+    "phone": "+77081655764",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova560@gmail.com",
+    "phone": "+77774179851",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Нурмагамбетов",
+    "email": "nurlan.nurmagambetov561@gmail.com",
+    "phone": "+77062276787",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova562@gmail.com",
+    "phone": "+77005090567",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov563@gmail.com",
+    "phone": "+77754683179",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Бекова",
+    "email": "aruzhan.bekova564@gmail.com",
+    "phone": "+77067183133",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov565@gmail.com",
+    "phone": "+77782498750",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ахметова",
+    "email": "saltanat.ahmetova566@gmail.com",
+    "phone": "+77786602280",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova567@gmail.com",
+    "phone": "+77002999536",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Смагулов",
+    "email": "nurlan.smagulov568@gmail.com",
+    "phone": "+77015851666",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali569@gmail.com",
+    "phone": "+77786855910",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Нурмагамбетов",
+    "email": "askar.nurmagambetov570@gmail.com",
+    "phone": "+77061288207",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova571@gmail.com",
+    "phone": "+77752405626",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova572@gmail.com",
+    "phone": "+77782674331",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Беков",
+    "email": "daniyar.bekov573@gmail.com",
+    "phone": "+77781205792",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Омарова",
+    "email": "saltanat.omarova574@gmail.com",
+    "phone": "+77026551087",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Касымов",
+    "email": "daniyar.kasymov575@gmail.com",
+    "phone": "+77016697177",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Сейткалиа",
+    "email": "gulnar.seitkalia576@gmail.com",
+    "phone": "+77051295399",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova577@gmail.com",
+    "phone": "+77474473387",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova578@gmail.com",
+    "phone": "+77768889010",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov579@gmail.com",
+    "phone": "+77767248927",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Жақсыбеков",
+    "email": "erzhan.zhaksybekov580@gmail.com",
+    "phone": "+77062844949",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova581@gmail.com",
+    "phone": "+77009872886",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Смагулов",
+    "email": "serik.smagulov582@gmail.com",
+    "phone": "+77065324245",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Тлеубергенов",
+    "email": "askar.tleubergenov583@gmail.com",
+    "phone": "+77471881213",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov584@gmail.com",
+    "phone": "+77063127603",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ермекова",
+    "email": "zhanar.ermekova585@gmail.com",
+    "phone": "+77023268839",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov586@gmail.com",
+    "phone": "+77764593081",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova587@gmail.com",
+    "phone": "+77011268804",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov588@gmail.com",
+    "phone": "+77013360643",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova589@gmail.com",
+    "phone": "+77719215350",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova590@gmail.com",
+    "phone": "+77754716053",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova591@gmail.com",
+    "phone": "+77002084896",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Нурмагамбетов",
+    "email": "bauyrzhan.nurmagambetov592@gmail.com",
+    "phone": "+77081364865",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Омарова",
+    "email": "nazerke.omarova593@gmail.com",
+    "phone": "+77781331069",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova594@gmail.com",
+    "phone": "+77786408386",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Жақсыбекова",
+    "email": "saltanat.zhaksybekova595@gmail.com",
+    "phone": "+77473977700",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova596@gmail.com",
+    "phone": "+77769746862",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Омаров",
+    "email": "nurlan.omarov597@gmail.com",
+    "phone": "+77789880087",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali598@gmail.com",
+    "phone": "+77716852665",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov599@gmail.com",
+    "phone": "+77065552183",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov600@gmail.com",
+    "phone": "+77768497296",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Жақсыбеков",
+    "email": "ruslan.zhaksybekov601@gmail.com",
+    "phone": "+77086424650",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov602@gmail.com",
+    "phone": "+77053357120",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov603@gmail.com",
+    "phone": "+77754529563",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov604@gmail.com",
+    "phone": "+77477026713",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Смагулов",
+    "email": "askar.smagulov605@gmail.com",
+    "phone": "+77766111647",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Тлеубергенова",
+    "email": "zhanar.tleubergenova606@gmail.com",
+    "phone": "+77083817721",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov607@gmail.com",
+    "phone": "+77021916671",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova608@gmail.com",
+    "phone": "+77053049028",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ахметова",
+    "email": "zhanar.ahmetova609@gmail.com",
+    "phone": "+77776344090",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Смагулова",
+    "email": "lazzat.smagulova610@gmail.com",
+    "phone": "+77012206378",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Смагулов",
+    "email": "aidar.smagulov611@gmail.com",
+    "phone": "+77089424011",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Омаров",
+    "email": "nurlan.omarov612@gmail.com",
+    "phone": "+77788148209",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov613@gmail.com",
+    "phone": "+77063125785",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova614@gmail.com",
+    "phone": "+77789829123",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova615@gmail.com",
+    "phone": "+77782972939",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Жақсыбекова",
+    "email": "zhanar.zhaksybekova616@gmail.com",
+    "phone": "+77051596417",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova617@gmail.com",
+    "phone": "+77774579057",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova618@gmail.com",
+    "phone": "+77087086078",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov619@gmail.com",
+    "phone": "+77072202749",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Нурмагамбетова",
+    "email": "madina.nurmagambetova620@gmail.com",
+    "phone": "+77051739684",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova621@gmail.com",
+    "phone": "+77714854969",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Беков",
+    "email": "nurlan.bekov622@gmail.com",
+    "phone": "+77015389098",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov623@gmail.com",
+    "phone": "+77713673712",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Омарова",
+    "email": "ainur.omarova624@gmail.com",
+    "phone": "+77085537600",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Омаров",
+    "email": "serik.omarov625@gmail.com",
+    "phone": "+77768716932",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Беков",
+    "email": "ruslan.bekov626@gmail.com",
+    "phone": "+77001819736",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Жақсыбеков",
+    "email": "erzhan.zhaksybekov627@gmail.com",
+    "phone": "+77711024027",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova628@gmail.com",
+    "phone": "+77475202516",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Беков",
+    "email": "bauyrzhan.bekov629@gmail.com",
+    "phone": "+77069906185",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova630@gmail.com",
+    "phone": "+77079504184",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Бекова",
+    "email": "lazzat.bekova631@gmail.com",
+    "phone": "+77064725001",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Смагулова",
+    "email": "nazerke.smagulova632@gmail.com",
+    "phone": "+77755255679",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov633@gmail.com",
+    "phone": "+77071623646",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Нурмагамбетова",
+    "email": "nazerke.nurmagambetova634@gmail.com",
+    "phone": "+77088298400",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Беков",
+    "email": "nurlan.bekov635@gmail.com",
+    "phone": "+77013627432",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Тлеубергенов",
+    "email": "askar.tleubergenov636@gmail.com",
+    "phone": "+77785291944",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova637@gmail.com",
+    "phone": "+77471891900",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ермеков",
+    "email": "marat.ermekov638@gmail.com",
+    "phone": "+77765891092",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova639@gmail.com",
+    "phone": "+77054176471",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov640@gmail.com",
+    "phone": "+77477810086",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov641@gmail.com",
+    "phone": "+77786038139",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov642@gmail.com",
+    "phone": "+77068797371",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Сейткалиа",
+    "email": "dina.seitkalia643@gmail.com",
+    "phone": "+77058030527",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ермекова",
+    "email": "saltanat.ermekova644@gmail.com",
+    "phone": "+77755964398",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov645@gmail.com",
+    "phone": "+77475241413",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ахметова",
+    "email": "aruzhan.ahmetova646@gmail.com",
+    "phone": "+77055102366",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Жақсыбеков",
+    "email": "erzhan.zhaksybekov647@gmail.com",
+    "phone": "+77712566184",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ермеков",
+    "email": "aidar.ermekov648@gmail.com",
+    "phone": "+77473778123",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Тлеубергенов",
+    "email": "marat.tleubergenov649@gmail.com",
+    "phone": "+77051445360",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov650@gmail.com",
+    "phone": "+77061346783",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Омаров",
+    "email": "aidar.omarov651@gmail.com",
+    "phone": "+77059770426",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov652@gmail.com",
+    "phone": "+77084715570",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Нурмагамбетов",
+    "email": "serik.nurmagambetov653@gmail.com",
+    "phone": "+77062264938",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Касымова",
+    "email": "lazzat.kasymova654@gmail.com",
+    "phone": "+77085886795",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov655@gmail.com",
+    "phone": "+77008153018",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Тлеубергенов",
+    "email": "arman.tleubergenov656@gmail.com",
+    "phone": "+77063837411",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Тлеубергенов",
+    "email": "daniyar.tleubergenov657@gmail.com",
+    "phone": "+77752240006",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova658@gmail.com",
+    "phone": "+77016885217",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ахметова",
+    "email": "gulnar.ahmetova659@gmail.com",
+    "phone": "+77086525483",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova660@gmail.com",
+    "phone": "+77716503928",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Нурмагамбетов",
+    "email": "serik.nurmagambetov661@gmail.com",
+    "phone": "+77014454140",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Жақсыбекова",
+    "email": "saltanat.zhaksybekova662@gmail.com",
+    "phone": "+77471830193",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova663@gmail.com",
+    "phone": "+77715779441",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov664@gmail.com",
+    "phone": "+77761874334",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov665@gmail.com",
+    "phone": "+77071943695",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Смагулова",
+    "email": "nazerke.smagulova666@gmail.com",
+    "phone": "+77012442676",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali667@gmail.com",
+    "phone": "+77767256679",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov668@gmail.com",
+    "phone": "+77014562065",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ахметов",
+    "email": "daniyar.ahmetov669@gmail.com",
+    "phone": "+77029058081",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Нурмагамбетов",
+    "email": "marat.nurmagambetov670@gmail.com",
+    "phone": "+77066359306",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova671@gmail.com",
+    "phone": "+77753598555",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov672@gmail.com",
+    "phone": "+77072516149",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova673@gmail.com",
+    "phone": "+77077860791",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov674@gmail.com",
+    "phone": "+77783732638",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Жақсыбекова",
+    "email": "nazerke.zhaksybekova675@gmail.com",
+    "phone": "+77003637039",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Касымова",
+    "email": "lazzat.kasymova676@gmail.com",
+    "phone": "+77057287281",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Омаров",
+    "email": "serik.omarov677@gmail.com",
+    "phone": "+77759201300",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Смагулова",
+    "email": "lazzat.smagulova678@gmail.com",
+    "phone": "+77015826044",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Смагулов",
+    "email": "marat.smagulov679@gmail.com",
+    "phone": "+77058339892",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova680@gmail.com",
+    "phone": "+77069154011",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov681@gmail.com",
+    "phone": "+77008020698",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Смагулов",
+    "email": "bauyrzhan.smagulov682@gmail.com",
+    "phone": "+77023376411",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova683@gmail.com",
+    "phone": "+77474396785",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali684@gmail.com",
+    "phone": "+77768042533",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia685@gmail.com",
+    "phone": "+77752604303",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Омаров",
+    "email": "bauyrzhan.omarov686@gmail.com",
+    "phone": "+77757448997",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Тлеубергенов",
+    "email": "daniyar.tleubergenov687@gmail.com",
+    "phone": "+77065111316",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ермеков",
+    "email": "daniyar.ermekov688@gmail.com",
+    "phone": "+77771939573",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov689@gmail.com",
+    "phone": "+77478760755",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova690@gmail.com",
+    "phone": "+77072183332",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov691@gmail.com",
+    "phone": "+77068298120",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Нурмагамбетов",
+    "email": "erzhan.nurmagambetov692@gmail.com",
+    "phone": "+77712736519",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov693@gmail.com",
+    "phone": "+77025983137",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov694@gmail.com",
+    "phone": "+77016014160",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova695@gmail.com",
+    "phone": "+77013824007",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali696@gmail.com",
+    "phone": "+77019208233",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia697@gmail.com",
+    "phone": "+77787318237",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Сейткали",
+    "email": "marat.seitkali698@gmail.com",
+    "phone": "+77052953402",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova699@gmail.com",
+    "phone": "+77477606390",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova700@gmail.com",
+    "phone": "+77005089652",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov701@gmail.com",
+    "phone": "+77775820288",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Омаров",
+    "email": "ruslan.omarov702@gmail.com",
+    "phone": "+77779980769",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Нурмагамбетова",
+    "email": "nazerke.nurmagambetova703@gmail.com",
+    "phone": "+77071485906",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova704@gmail.com",
+    "phone": "+77077961100",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov705@gmail.com",
+    "phone": "+77761158575",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova706@gmail.com",
+    "phone": "+77089063380",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Омаров",
+    "email": "aidar.omarov707@gmail.com",
+    "phone": "+77712897360",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Смагулов",
+    "email": "marat.smagulov708@gmail.com",
+    "phone": "+77773627059",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Смагулов",
+    "email": "nurlan.smagulov709@gmail.com",
+    "phone": "+77475969381",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali710@gmail.com",
+    "phone": "+77071026059",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Беков",
+    "email": "nurlan.bekov711@gmail.com",
+    "phone": "+77711822774",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov712@gmail.com",
+    "phone": "+77474321484",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Смагулов",
+    "email": "ruslan.smagulov713@gmail.com",
+    "phone": "+77767402209",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Смагулов",
+    "email": "arman.smagulov714@gmail.com",
+    "phone": "+77059244885",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova715@gmail.com",
+    "phone": "+77001978466",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Беков",
+    "email": "marat.bekov716@gmail.com",
+    "phone": "+77078271165",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ермеков",
+    "email": "erzhan.ermekov717@gmail.com",
+    "phone": "+77058529239",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Нурмагамбетова",
+    "email": "madina.nurmagambetova718@gmail.com",
+    "phone": "+77013730887",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali719@gmail.com",
+    "phone": "+77476970312",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Тлеубергенова",
+    "email": "madina.tleubergenova720@gmail.com",
+    "phone": "+77768442471",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Беков",
+    "email": "askar.bekov721@gmail.com",
+    "phone": "+77788918698",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Бекова",
+    "email": "saltanat.bekova722@gmail.com",
+    "phone": "+77766456477",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov723@gmail.com",
+    "phone": "+77015317103",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Нурмагамбетов",
+    "email": "ruslan.nurmagambetov724@gmail.com",
+    "phone": "+77016142909",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova725@gmail.com",
+    "phone": "+77026057946",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Тлеубергенов",
+    "email": "marat.tleubergenov726@gmail.com",
+    "phone": "+77009553969",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Нурмагамбетова",
+    "email": "zhanar.nurmagambetova727@gmail.com",
+    "phone": "+77783146520",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Омаров",
+    "email": "aidar.omarov728@gmail.com",
+    "phone": "+77762803917",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Сейткали",
+    "email": "arman.seitkali729@gmail.com",
+    "phone": "+77754297696",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Бекова",
+    "email": "madina.bekova730@gmail.com",
+    "phone": "+77007567234",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Сейткалиа",
+    "email": "ainur.seitkalia731@gmail.com",
+    "phone": "+77089425039",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Жақсыбекова",
+    "email": "aigul.zhaksybekova732@gmail.com",
+    "phone": "+77716138000",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Жақсыбекова",
+    "email": "saltanat.zhaksybekova733@gmail.com",
+    "phone": "+77777691057",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Бекова",
+    "email": "zhanar.bekova734@gmail.com",
+    "phone": "+77478852472",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov735@gmail.com",
+    "phone": "+77076490199",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Жақсыбеков",
+    "email": "serik.zhaksybekov736@gmail.com",
+    "phone": "+77762413995",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Нурмагамбетов",
+    "email": "bauyrzhan.nurmagambetov737@gmail.com",
+    "phone": "+77784761519",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali738@gmail.com",
+    "phone": "+77774466423",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova739@gmail.com",
+    "phone": "+77065960956",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Тлеубергенова",
+    "email": "ainur.tleubergenova740@gmail.com",
+    "phone": "+77718837439",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov741@gmail.com",
+    "phone": "+77758575866",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova742@gmail.com",
+    "phone": "+77051373101",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Тлеубергенов",
+    "email": "nurlan.tleubergenov743@gmail.com",
+    "phone": "+77474507893",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov744@gmail.com",
+    "phone": "+77087459121",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Бекова",
+    "email": "aruzhan.bekova745@gmail.com",
+    "phone": "+77025791929",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Нурмагамбетова",
+    "email": "zhanar.nurmagambetova746@gmail.com",
+    "phone": "+77755984323",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ахметов",
+    "email": "erzhan.ahmetov747@gmail.com",
+    "phone": "+77023231388",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova748@gmail.com",
+    "phone": "+77009832313",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Тлеубергенова",
+    "email": "dina.tleubergenova749@gmail.com",
+    "phone": "+77083648900",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Нурмагамбетов",
+    "email": "aidar.nurmagambetov750@gmail.com",
+    "phone": "+77713978788",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova751@gmail.com",
+    "phone": "+77074788543",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Бекова",
+    "email": "aigul.bekova752@gmail.com",
+    "phone": "+77777145705",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov753@gmail.com",
+    "phone": "+77783074186",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova754@gmail.com",
+    "phone": "+77078955506",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov755@gmail.com",
+    "phone": "+77759754533",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Смагулова",
+    "email": "aruzhan.smagulova756@gmail.com",
+    "phone": "+77478611135",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova757@gmail.com",
+    "phone": "+77027964035",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova758@gmail.com",
+    "phone": "+77756469420",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ермеков",
+    "email": "marat.ermekov759@gmail.com",
+    "phone": "+77012873498",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Бекова",
+    "email": "nazerke.bekova760@gmail.com",
+    "phone": "+77777116437",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali761@gmail.com",
+    "phone": "+77755982862",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova762@gmail.com",
+    "phone": "+77716905890",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Касымова",
+    "email": "lazzat.kasymova763@gmail.com",
+    "phone": "+77055988267",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova764@gmail.com",
+    "phone": "+77002066394",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Жақсыбеков",
+    "email": "daniyar.zhaksybekov765@gmail.com",
+    "phone": "+77785632677",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ермеков",
+    "email": "daniyar.ermekov766@gmail.com",
+    "phone": "+77069794492",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova767@gmail.com",
+    "phone": "+77711032782",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Нурмагамбетова",
+    "email": "aruzhan.nurmagambetova768@gmail.com",
+    "phone": "+77761366979",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali769@gmail.com",
+    "phone": "+77023706670",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Смагулова",
+    "email": "aigul.smagulova770@gmail.com",
+    "phone": "+77789424533",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov771@gmail.com",
+    "phone": "+77069305558",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Тлеубергенов",
+    "email": "erzhan.tleubergenov772@gmail.com",
+    "phone": "+77768426250",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Тлеубергенов",
+    "email": "arman.tleubergenov773@gmail.com",
+    "phone": "+77014265066",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov774@gmail.com",
+    "phone": "+77067556627",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova775@gmail.com",
+    "phone": "+77082662517",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Сейткали",
+    "email": "serik.seitkali776@gmail.com",
+    "phone": "+77074892820",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Тлеубергенов",
+    "email": "daniyar.tleubergenov777@gmail.com",
+    "phone": "+77087829552",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov778@gmail.com",
+    "phone": "+77063222018",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ермекова",
+    "email": "aruzhan.ermekova779@gmail.com",
+    "phone": "+77479656080",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov780@gmail.com",
+    "phone": "+77785128120",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Беков",
+    "email": "erzhan.bekov781@gmail.com",
+    "phone": "+77018291889",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Нурмагамбетова",
+    "email": "gulnar.nurmagambetova782@gmail.com",
+    "phone": "+77027210117",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov783@gmail.com",
+    "phone": "+77073185159",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova784@gmail.com",
+    "phone": "+77021323065",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Омаров",
+    "email": "nurlan.omarov785@gmail.com",
+    "phone": "+77789465122",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ермеков",
+    "email": "marat.ermekov786@gmail.com",
+    "phone": "+77788869548",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Бекова",
+    "email": "gulnar.bekova787@gmail.com",
+    "phone": "+77474914971",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova788@gmail.com",
+    "phone": "+77754250395",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Сейткали",
+    "email": "daniyar.seitkali789@gmail.com",
+    "phone": "+77756316083",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova790@gmail.com",
+    "phone": "+77787775147",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Сейткалиа",
+    "email": "zhanar.seitkalia791@gmail.com",
+    "phone": "+77719383632",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Сейткалиа",
+    "email": "nazerke.seitkalia792@gmail.com",
+    "phone": "+77775296159",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Бекова",
+    "email": "aruzhan.bekova793@gmail.com",
+    "phone": "+77014576993",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Жақсыбекова",
+    "email": "saltanat.zhaksybekova794@gmail.com",
+    "phone": "+77085430188",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Беков",
+    "email": "bauyrzhan.bekov795@gmail.com",
+    "phone": "+77784362611",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Нурмагамбетова",
+    "email": "ainur.nurmagambetova796@gmail.com",
+    "phone": "+77021824010",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ермеков",
+    "email": "marat.ermekov797@gmail.com",
+    "phone": "+77078590338",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia798@gmail.com",
+    "phone": "+77025340788",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ахметова",
+    "email": "zhanar.ahmetova799@gmail.com",
+    "phone": "+77086233887",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Омаров",
+    "email": "marat.omarov800@gmail.com",
+    "phone": "+77012668441",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Бекова",
+    "email": "aigul.bekova801@gmail.com",
+    "phone": "+77065763042",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova802@gmail.com",
+    "phone": "+77786438133",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Тлеубергенова",
+    "email": "gulnar.tleubergenova803@gmail.com",
+    "phone": "+77059617030",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova804@gmail.com",
+    "phone": "+77755038566",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Тлеубергенова",
+    "email": "dina.tleubergenova805@gmail.com",
+    "phone": "+77765308939",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali806@gmail.com",
+    "phone": "+77785372076",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Омарова",
+    "email": "zhanar.omarova807@gmail.com",
+    "phone": "+77064696564",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov808@gmail.com",
+    "phone": "+77017742662",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Жақсыбеков",
+    "email": "askar.zhaksybekov809@gmail.com",
+    "phone": "+77476044254",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Нурмагамбетов",
+    "email": "bauyrzhan.nurmagambetov810@gmail.com",
+    "phone": "+77057024487",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova811@gmail.com",
+    "phone": "+77078556235",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov812@gmail.com",
+    "phone": "+77783944683",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Касымов",
+    "email": "bauyrzhan.kasymov813@gmail.com",
+    "phone": "+77058270321",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ахметов",
+    "email": "aidar.ahmetov814@gmail.com",
+    "phone": "+77085280333",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov815@gmail.com",
+    "phone": "+77788109024",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov816@gmail.com",
+    "phone": "+77051403269",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Бекова",
+    "email": "gulnar.bekova817@gmail.com",
+    "phone": "+77002575761",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Бекова",
+    "email": "dina.bekova818@gmail.com",
+    "phone": "+77056582356",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ермекова",
+    "email": "gulnar.ermekova819@gmail.com",
+    "phone": "+77475091197",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova820@gmail.com",
+    "phone": "+77007840262",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Беков",
+    "email": "askar.bekov821@gmail.com",
+    "phone": "+77019744002",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Касымов",
+    "email": "askar.kasymov822@gmail.com",
+    "phone": "+77786342618",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Омаров",
+    "email": "serik.omarov823@gmail.com",
+    "phone": "+77788209741",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova824@gmail.com",
+    "phone": "+77052039740",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov825@gmail.com",
+    "phone": "+77022706177",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Жақсыбеков",
+    "email": "nurlan.zhaksybekov826@gmail.com",
+    "phone": "+77063617172",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov827@gmail.com",
+    "phone": "+77083941299",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ермекова",
+    "email": "gulnar.ermekova828@gmail.com",
+    "phone": "+77473930642",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov829@gmail.com",
+    "phone": "+77086352857",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Касымова",
+    "email": "dina.kasymova830@gmail.com",
+    "phone": "+77719325403",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova831@gmail.com",
+    "phone": "+77073021002",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Касымов",
+    "email": "ruslan.kasymov832@gmail.com",
+    "phone": "+77011932264",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Бекова",
+    "email": "madina.bekova833@gmail.com",
+    "phone": "+77775468928",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali834@gmail.com",
+    "phone": "+77768062388",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Нурмагамбетова",
+    "email": "dina.nurmagambetova835@gmail.com",
+    "phone": "+77008461858",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ахметова",
+    "email": "madina.ahmetova836@gmail.com",
+    "phone": "+77715116964",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Ахметов",
+    "email": "erzhan.ahmetov837@gmail.com",
+    "phone": "+77029916913",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Жақсыбеков",
+    "email": "bauyrzhan.zhaksybekov838@gmail.com",
+    "phone": "+77074490398",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Касымова",
+    "email": "gulnar.kasymova839@gmail.com",
+    "phone": "+77087936373",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova840@gmail.com",
+    "phone": "+77788440091",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova841@gmail.com",
+    "phone": "+77004859966",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Бекова",
+    "email": "aigul.bekova842@gmail.com",
+    "phone": "+77782757631",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov843@gmail.com",
+    "phone": "+77073544943",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova844@gmail.com",
+    "phone": "+77717521719",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova845@gmail.com",
+    "phone": "+77071423311",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Касымова",
+    "email": "gulnar.kasymova846@gmail.com",
+    "phone": "+77781293262",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Тлеубергенов",
+    "email": "aidar.tleubergenov847@gmail.com",
+    "phone": "+77471976355",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova848@gmail.com",
+    "phone": "+77779960169",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova849@gmail.com",
+    "phone": "+77001469433",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ахметова",
+    "email": "saltanat.ahmetova850@gmail.com",
+    "phone": "+77788714961",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova851@gmail.com",
+    "phone": "+77014092865",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ахметова",
+    "email": "aigul.ahmetova852@gmail.com",
+    "phone": "+77077321605",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali853@gmail.com",
+    "phone": "+77785901924",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Нурмагамбетова",
+    "email": "zhanar.nurmagambetova854@gmail.com",
+    "phone": "+77786768132",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Омарова",
+    "email": "aigul.omarova855@gmail.com",
+    "phone": "+77717419098",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova856@gmail.com",
+    "phone": "+77765620149",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova857@gmail.com",
+    "phone": "+77764461703",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova858@gmail.com",
+    "phone": "+77055130333",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Ахметова",
+    "email": "zhanar.ahmetova859@gmail.com",
+    "phone": "+77475266280",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Сейткалиа",
+    "email": "ainur.seitkalia860@gmail.com",
+    "phone": "+77082887072",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali861@gmail.com",
+    "phone": "+77078334145",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Омаров",
+    "email": "daniyar.omarov862@gmail.com",
+    "phone": "+77067972392",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov863@gmail.com",
+    "phone": "+77769667633",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ермеков",
+    "email": "aidar.ermekov864@gmail.com",
+    "phone": "+77061752982",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Тлеубергенов",
+    "email": "serik.tleubergenov865@gmail.com",
+    "phone": "+77478522930",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova866@gmail.com",
+    "phone": "+77782448791",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov867@gmail.com",
+    "phone": "+77053095225",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ермекова",
+    "email": "saltanat.ermekova868@gmail.com",
+    "phone": "+77063263794",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov869@gmail.com",
+    "phone": "+77073844743",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Нурмагамбетов",
+    "email": "askar.nurmagambetov870@gmail.com",
+    "phone": "+77028969351",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ахметов",
+    "email": "askar.ahmetov871@gmail.com",
+    "phone": "+77061991775",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Бекова",
+    "email": "gulnar.bekova872@gmail.com",
+    "phone": "+77014323332",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Сейткали",
+    "email": "erzhan.seitkali873@gmail.com",
+    "phone": "+77712030016",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali874@gmail.com",
+    "phone": "+77054774764",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Тлеубергенов",
+    "email": "bauyrzhan.tleubergenov875@gmail.com",
+    "phone": "+77065543521",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Касымова",
+    "email": "gulnar.kasymova876@gmail.com",
+    "phone": "+77063131319",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova877@gmail.com",
+    "phone": "+77767040868",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ермеков",
+    "email": "bauyrzhan.ermekov878@gmail.com",
+    "phone": "+77015779589",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Омарова",
+    "email": "ainur.omarova879@gmail.com",
+    "phone": "+77006384461",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova880@gmail.com",
+    "phone": "+77027014554",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova881@gmail.com",
+    "phone": "+77479715588",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Сейткалиа",
+    "email": "madina.seitkalia882@gmail.com",
+    "phone": "+77003345229",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Омарова",
+    "email": "nazerke.omarova883@gmail.com",
+    "phone": "+77077163700",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ахметова",
+    "email": "nazerke.ahmetova884@gmail.com",
+    "phone": "+77761516493",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ахметов",
+    "email": "marat.ahmetov885@gmail.com",
+    "phone": "+77068575371",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Жақсыбеков",
+    "email": "marat.zhaksybekov886@gmail.com",
+    "phone": "+77071047970",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Ахметов",
+    "email": "marat.ahmetov887@gmail.com",
+    "phone": "+77762369327",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Бекова",
+    "email": "nazerke.bekova888@gmail.com",
+    "phone": "+77089624994",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ермеков",
+    "email": "arman.ermekov889@gmail.com",
+    "phone": "+77473427041",
+    "role": "customer",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Нурмагамбетова",
+    "email": "aigul.nurmagambetova890@gmail.com",
+    "phone": "+77017255797",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ахметов",
+    "email": "nurlan.ahmetov891@gmail.com",
+    "phone": "+77751349193",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Омаров",
+    "email": "arman.omarov892@gmail.com",
+    "phone": "+77785504457",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Нурмагамбетов",
+    "email": "nurlan.nurmagambetov893@gmail.com",
+    "phone": "+77712861786",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Смагулов",
+    "email": "daniyar.smagulov894@gmail.com",
+    "phone": "+77474978589",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Беков",
+    "email": "ruslan.bekov895@gmail.com",
+    "phone": "+77476215814",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov896@gmail.com",
+    "phone": "+77023893847",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Касымов",
+    "email": "erzhan.kasymov897@gmail.com",
+    "phone": "+77019476121",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ермекова",
+    "email": "dina.ermekova898@gmail.com",
+    "phone": "+77066204027",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Тлеубергенова",
+    "email": "nazerke.tleubergenova899@gmail.com",
+    "phone": "+77784818146",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Сейткалиа",
+    "email": "gulnar.seitkalia900@gmail.com",
+    "phone": "+77755404223",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova901@gmail.com",
+    "phone": "+77753114302",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Смагулова",
+    "email": "dina.smagulova902@gmail.com",
+    "phone": "+77083604959",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Тлеубергенова",
+    "email": "aruzhan.tleubergenova903@gmail.com",
+    "phone": "+77006512584",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Омаров",
+    "email": "nurlan.omarov904@gmail.com",
+    "phone": "+77752704942",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Ермекова",
+    "email": "aigul.ermekova905@gmail.com",
+    "phone": "+77003517370",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Сейткали",
+    "email": "bauyrzhan.seitkali906@gmail.com",
+    "phone": "+77775820647",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Жақсыбеков",
+    "email": "aidar.zhaksybekov907@gmail.com",
+    "phone": "+77089529933",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Смагулов",
+    "email": "serik.smagulov908@gmail.com",
+    "phone": "+77789946435",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova909@gmail.com",
+    "phone": "+77778665156",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova910@gmail.com",
+    "phone": "+77065964735",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Омарова",
+    "email": "madina.omarova911@gmail.com",
+    "phone": "+77072409639",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Омарова",
+    "email": "ainur.omarova912@gmail.com",
+    "phone": "+77771786023",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ермекова",
+    "email": "dina.ermekova913@gmail.com",
+    "phone": "+77079286389",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Сейткалиа",
+    "email": "ainur.seitkalia914@gmail.com",
+    "phone": "+77785521720",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Омарова",
+    "email": "lazzat.omarova915@gmail.com",
+    "phone": "+77066759550",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova916@gmail.com",
+    "phone": "+77088558277",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova917@gmail.com",
+    "phone": "+77079837888",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Жақсыбекова",
+    "email": "lazzat.zhaksybekova918@gmail.com",
+    "phone": "+77015302558",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Ахметова",
+    "email": "gulnar.ahmetova919@gmail.com",
+    "phone": "+77769324874",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Омарова",
+    "email": "aigul.omarova920@gmail.com",
+    "phone": "+77787246670",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Касымов",
+    "email": "arman.kasymov921@gmail.com",
+    "phone": "+77085230103",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ермекова",
+    "email": "lazzat.ermekova922@gmail.com",
+    "phone": "+77477916827",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Беков",
+    "email": "nurlan.bekov923@gmail.com",
+    "phone": "+77777999041",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Тлеубергенова",
+    "email": "lazzat.tleubergenova924@gmail.com",
+    "phone": "+77075718468",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Ахметова",
+    "email": "aruzhan.ahmetova925@gmail.com",
+    "phone": "+77767563956",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Жақсыбекова",
+    "email": "aruzhan.zhaksybekova926@gmail.com",
+    "phone": "+77053751015",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova927@gmail.com",
+    "phone": "+77008731706",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ахметова",
+    "email": "nazerke.ahmetova928@gmail.com",
+    "phone": "+77003199667",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Мадина",
+    "last_name": "Ермекова",
+    "email": "madina.ermekova929@gmail.com",
+    "phone": "+77064380694",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ермекова",
+    "email": "lazzat.ermekova930@gmail.com",
+    "phone": "+77013230528",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ахметова",
+    "email": "saltanat.ahmetova931@gmail.com",
+    "phone": "+77082405076",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Касымов",
+    "email": "serik.kasymov932@gmail.com",
+    "phone": "+77786354916",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova933@gmail.com",
+    "phone": "+77079650494",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Нурмагамбетова",
+    "email": "dina.nurmagambetova934@gmail.com",
+    "phone": "+77081713471",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Сейткалиа",
+    "email": "aruzhan.seitkalia935@gmail.com",
+    "phone": "+77773189021",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Беков",
+    "email": "arman.bekov936@gmail.com",
+    "phone": "+77473303390",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Нурмагамбетов",
+    "email": "askar.nurmagambetov937@gmail.com",
+    "phone": "+77715410463",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Касымов",
+    "email": "aidar.kasymov938@gmail.com",
+    "phone": "+77756455943",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ермекова",
+    "email": "nazerke.ermekova939@gmail.com",
+    "phone": "+77776472330",
+    "role": "manager",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Беков",
+    "email": "askar.bekov940@gmail.com",
+    "phone": "+77012041300",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Тлеубергенов",
+    "email": "bauyrzhan.tleubergenov941@gmail.com",
+    "phone": "+77012057517",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Сейткалиа",
+    "email": "aigul.seitkalia942@gmail.com",
+    "phone": "+77471256068",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Ахметов",
+    "email": "daniyar.ahmetov943@gmail.com",
+    "phone": "+77772784174",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Ахметова",
+    "email": "dina.ahmetova944@gmail.com",
+    "phone": "+77018531479",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Сейткалиа",
+    "email": "saltanat.seitkalia945@gmail.com",
+    "phone": "+77754250973",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Нурмагамбетова",
+    "email": "saltanat.nurmagambetova946@gmail.com",
+    "phone": "+77763616075",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ермеков",
+    "email": "bauyrzhan.ermekov947@gmail.com",
+    "phone": "+77758114595",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Жақсыбекова",
+    "email": "ainur.zhaksybekova948@gmail.com",
+    "phone": "+77088801556",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ахметов",
+    "email": "serik.ahmetov949@gmail.com",
+    "phone": "+77473550466",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Омаров",
+    "email": "askar.omarov950@gmail.com",
+    "phone": "+77715214956",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Тлеубергенов",
+    "email": "ruslan.tleubergenov951@gmail.com",
+    "phone": "+77054193769",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Касымова",
+    "email": "zhanar.kasymova952@gmail.com",
+    "phone": "+77054703296",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Ахметова",
+    "email": "lazzat.ahmetova953@gmail.com",
+    "phone": "+77019366070",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov954@gmail.com",
+    "phone": "+77073332340",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Ахметов",
+    "email": "arman.ahmetov955@gmail.com",
+    "phone": "+77067316972",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Ахметова",
+    "email": "nazerke.ahmetova956@gmail.com",
+    "phone": "+77068489933",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Сейткали",
+    "email": "marat.seitkali957@gmail.com",
+    "phone": "+77082906450",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Ермеков",
+    "email": "serik.ermekov958@gmail.com",
+    "phone": "+77762050862",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Смагулова",
+    "email": "saltanat.smagulova959@gmail.com",
+    "phone": "+77068977736",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova960@gmail.com",
+    "phone": "+77765622703",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Омарова",
+    "email": "dina.omarova961@gmail.com",
+    "phone": "+77051531178",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Касымов",
+    "email": "nurlan.kasymov962@gmail.com",
+    "phone": "+77787567231",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova963@gmail.com",
+    "phone": "+77089782628",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova964@gmail.com",
+    "phone": "+77008241310",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Тлеубергенов",
+    "email": "erzhan.tleubergenov965@gmail.com",
+    "phone": "+77054618782",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Касымов",
+    "email": "daniyar.kasymov966@gmail.com",
+    "phone": "+77787048927",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Ахметов",
+    "email": "ruslan.ahmetov967@gmail.com",
+    "phone": "+77015784915",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Ермеков",
+    "email": "aidar.ermekov968@gmail.com",
+    "phone": "+77711493786",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Серік",
+    "last_name": "Нурмагамбетов",
+    "email": "serik.nurmagambetov969@gmail.com",
+    "phone": "+77753272099",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Смагулов",
+    "email": "erzhan.smagulov970@gmail.com",
+    "phone": "+77772600298",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Сейткали",
+    "email": "erzhan.seitkali971@gmail.com",
+    "phone": "+77474885985",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova972@gmail.com",
+    "phone": "+77784823389",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Жанар",
+    "last_name": "Смагулова",
+    "email": "zhanar.smagulova973@gmail.com",
+    "phone": "+77787808586",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Касымов",
+    "email": "arman.kasymov974@gmail.com",
+    "phone": "+77069583829",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Сейткали",
+    "email": "ruslan.seitkali975@gmail.com",
+    "phone": "+77027781152",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Данияр",
+    "last_name": "Нурмагамбетов",
+    "email": "daniyar.nurmagambetov976@gmail.com",
+    "phone": "+77764009665",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ержан",
+    "last_name": "Омаров",
+    "email": "erzhan.omarov977@gmail.com",
+    "phone": "+77058697954",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Касымова",
+    "email": "aigul.kasymova978@gmail.com",
+    "phone": "+77767301542",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Жақсыбеков",
+    "email": "arman.zhaksybekov979@gmail.com",
+    "phone": "+77018274919",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Сейткалиа",
+    "email": "nazerke.seitkalia980@gmail.com",
+    "phone": "+77007687633",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Дина",
+    "last_name": "Жақсыбекова",
+    "email": "dina.zhaksybekova981@gmail.com",
+    "phone": "+77053812895",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Назерке",
+    "last_name": "Касымова",
+    "email": "nazerke.kasymova982@gmail.com",
+    "phone": "+77025365931",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Ермекова",
+    "email": "ainur.ermekova983@gmail.com",
+    "phone": "+77083468693",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Сейткали",
+    "email": "nurlan.seitkali984@gmail.com",
+    "phone": "+77079180025",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Асқар",
+    "last_name": "Ермеков",
+    "email": "askar.ermekov985@gmail.com",
+    "phone": "+77065758782",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Ермекова",
+    "email": "saltanat.ermekova986@gmail.com",
+    "phone": "+77479167930",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Руслан",
+    "last_name": "Жақсыбеков",
+    "email": "ruslan.zhaksybekov987@gmail.com",
+    "phone": "+77782015812",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Нұрлан",
+    "last_name": "Ермеков",
+    "email": "nurlan.ermekov988@gmail.com",
+    "phone": "+77013440431",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айгүл",
+    "last_name": "Бекова",
+    "email": "aigul.bekova989@gmail.com",
+    "phone": "+77471926582",
+    "role": "veterinarian",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Аружан",
+    "last_name": "Омарова",
+    "email": "aruzhan.omarova990@gmail.com",
+    "phone": "+77756369601",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Марат",
+    "last_name": "Касымов",
+    "email": "marat.kasymov991@gmail.com",
+    "phone": "+77016676539",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Салтанат",
+    "last_name": "Тлеубергенова",
+    "email": "saltanat.tleubergenova992@gmail.com",
+    "phone": "+77079846685",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Бауыржан",
+    "last_name": "Ахметов",
+    "email": "bauyrzhan.ahmetov993@gmail.com",
+    "phone": "+77788696684",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Ләззат",
+    "last_name": "Касымова",
+    "email": "lazzat.kasymova994@gmail.com",
+    "phone": "+77716677116",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Арман",
+    "last_name": "Нурмагамбетов",
+    "email": "arman.nurmagambetov995@gmail.com",
+    "phone": "+77005893539",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айдар",
+    "last_name": "Сейткали",
+    "email": "aidar.seitkali996@gmail.com",
+    "phone": "+77065210774",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Гүлнар",
+    "last_name": "Смагулова",
+    "email": "gulnar.smagulova997@gmail.com",
+    "phone": "+77054070908",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Смагулова",
+    "email": "ainur.smagulova998@gmail.com",
+    "phone": "+77028576483",
+    "role": "admin",
+    "plan": "ZooShop"
+  },
+  {
+    "first_name": "Айнұр",
+    "last_name": "Бекова",
+    "email": "ainur.bekova999@gmail.com",
+    "phone": "+77066426826",
+    "role": "admin",
+    "plan": "ZooShop"
+  }
+]

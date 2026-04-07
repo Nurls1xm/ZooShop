@@ -1,0 +1,267 @@
+╔═══════════════════════════════════════════════════════════════╗
+║              СТРУКТУРА ПРОЕКТА ZOOSHOP.KZ                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+zooshop-kz/
+│
+├── 📁 models/                    # MongoDB модели
+│   ├── User.js                   # Модель пользователя (4 роли)
+│   ├── Product.js                # Модель товара
+│   └── Order.js                  # Модель заказа
+│
+├── 📁 routes/                    # API маршруты
+│   ├── auth.js                   # Регистрация/Вход
+│   ├── products.js               # CRUD товаров
+│   ├── orders.js                 # Управление заказами
+│   └── users.js                  # Профиль, избранное
+│
+├── 📁 middleware/                # Промежуточное ПО
+│   └── auth.js                   # JWT проверка
+│
+├── 📁 scripts/                   # Скрипты
+│   └── seed.js                   # Загрузка данных в БД
+│
+├── 📁 public/                    # Frontend файлы
+│   │
+│   ├── 📁 css/
+│   │   └── style.css             # Все стили (адаптивные)
+│   │
+│   ├── 📁 js/
+│   │   ├── app.js                # Основная логика (API, корзина, избранное)
+│   │   └── router.js             # SPA роутинг (все страницы)
+│   │
+│   └── index.html                # Главный HTML (UTF-8)
+│
+├── 📄 server.js                  # Express сервер
+├── 📄 package.json               # Зависимости npm
+├── 📄 .env.example               # Пример конфигурации
+├── 📄 .gitignore                 # Git игнор
+│
+├── 📄 zooshop_users_fixed.json   # 1000 пользователей
+│
+├── 📚 ДОКУМЕНТАЦИЯ:
+├── 📄 README.md                  # Основная документация
+├── 📄 FEATURES.md                # Список возможностей
+├── 📄 INSTALL_UBUNTU.md          # Детальная установка Ubuntu
+├── 📄 UBUNTU_COMMANDS.txt        # Команды для Ubuntu
+├── 📄 START_ON_UBUNTU.txt        # Быстрая шпаргалка
+├── 📄 QUICK_START_UBUNTU.sh      # Автоматический скрипт
+├── 📄 TEST_UTF8.md               # Проверка кодировки
+└── 📄 PROJECT_STRUCTURE.txt      # Этот файл
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    ОПИСАНИЕ КОМПОНЕНТОВ                       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────┐
+│ BACKEND (Node.js + Express + MongoDB)                         │
+└───────────────────────────────────────────────────────────────┘
+
+server.js
+  ├─ Express сервер
+  ├─ MongoDB подключение (UTF-8)
+  ├─ Middleware (CORS, JSON, static)
+  └─ Роуты подключение
+
+models/User.js
+  ├─ Схема пользователя
+  ├─ 4 роли: customer, manager, veterinarian, admin
+  ├─ Хеширование паролей (bcryptjs)
+  └─ Избранное (массив ID товаров)
+
+models/Product.js
+  ├─ Схема товара
+  ├─ Категории: ит, мысық, құс, балық, кеміргіш, басқа
+  ├─ Цена, скидка, бренд
+  ├─ Флаги: isHit, isNew
+  └─ Отзывы
+
+models/Order.js
+  ├─ Схема заказа
+  ├─ Связь с User и Product
+  ├─ Адрес доставки
+  ├─ Способ оплаты
+  └─ Статус заказа
+
+routes/auth.js
+  ├─ POST /api/auth/register - Регистрация
+  ├─ POST /api/auth/login - Вход
+  └─ JWT токены
+
+routes/products.js
+  ├─ GET /api/products - Все товары (с фильтрами)
+  ├─ GET /api/products/:id - Один товар
+  ├─ GET /api/products/filter/hits - Хиты
+  ├─ GET /api/products/filter/new - Новинки
+  └─ GET /api/products/filter/discounts - Скидки
+
+routes/orders.js
+  ├─ POST /api/orders - Создать заказ
+  ├─ GET /api/orders/my - Мои заказы
+  └─ GET /api/orders/:id - Один заказ
+
+routes/users.js
+  ├─ GET /api/users/profile - Профиль
+  ├─ PUT /api/users/profile - Обновить профиль
+  ├─ GET /api/users/favorites - Избранное
+  └─ POST /api/users/favorites/:id - Добавить/удалить
+
+middleware/auth.js
+  └─ Проверка JWT токена
+
+scripts/seed.js
+  ├─ Загрузка 1000 пользователей из JSON
+  └─ Создание 12 примеров товаров
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ FRONTEND (Vanilla JS + CSS3)                                  │
+└───────────────────────────────────────────────────────────────┘
+
+public/index.html
+  ├─ Хедер (логотип, поиск, корзина, избранное, профиль)
+  ├─ Навигация (7 пунктов меню)
+  ├─ <div id="app"> - динамический контент
+  └─ Футер (4 колонки с информацией)
+
+public/css/style.css
+  ├─ Общие стили
+  ├─ Хедер и навигация
+  ├─ Баннер
+  ├─ Категории (grid)
+  ├─ Карточки товаров (hover эффекты)
+  ├─ Футер
+  └─ Адаптивность (@media queries)
+
+public/js/app.js
+  ├─ API функции (fetch запросы)
+  ├─ Корзина (localStorage)
+  ├─ Избранное (localStorage)
+  ├─ Авторизация (JWT)
+  ├─ Уведомления
+  └─ Инициализация
+
+public/js/router.js
+  ├─ SPA роутер
+  ├─ 12+ страниц:
+  │   ├─ / - Главная
+  │   ├─ /catalog - Каталог
+  │   ├─ /cart - Корзина
+  │   ├─ /checkout - Оформление
+  │   ├─ /favorites - Избранное
+  │   ├─ /login - Вход
+  │   ├─ /register - Регистрация
+  │   ├─ /profile - Профиль
+  │   ├─ /about - О компании
+  │   ├─ /delivery - Доставка
+  │   ├─ /payment - Оплата
+  │   ├─ /returns - Возврат
+  │   ├─ /contacts - Контакты
+  │   └─ /404 - Не найдено
+  └─ Рендеринг товаров
+
+
+┌───────────────────────────────────────────────────────────────┐
+│ БАЗА ДАННЫХ (MongoDB)                                         │
+└───────────────────────────────────────────────────────────────┘
+
+База: zooshop_kz
+
+Коллекции:
+
+users (1000 записей)
+  ├─ first_name: String
+  ├─ last_name: String
+  ├─ email: String (unique)
+  ├─ phone: String
+  ├─ password: String (hashed)
+  ├─ role: String (customer/manager/veterinarian/admin)
+  ├─ plan: String
+  ├─ favorites: [ObjectId]
+  └─ createdAt: Date
+
+products (12 записей)
+  ├─ name: String
+  ├─ description: String
+  ├─ price: Number
+  ├─ oldPrice: Number
+  ├─ category: String
+  ├─ brand: String
+  ├─ image: String
+  ├─ images: [String]
+  ├─ inStock: Boolean
+  ├─ stock: Number
+  ├─ isHit: Boolean
+  ├─ isNew: Boolean
+  ├─ discount: Number
+  ├─ rating: Number
+  ├─ reviews: [Object]
+  └─ createdAt: Date
+
+orders
+  ├─ user: ObjectId
+  ├─ items: [Object]
+  ├─ totalAmount: Number
+  ├─ deliveryAddress: Object
+  ├─ paymentMethod: String
+  ├─ status: String
+  └─ createdAt: Date
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    ТЕХНОЛОГИИ                                 ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Backend:
+  • Node.js 18+
+  • Express 4.18
+  • MongoDB 6.0
+  • Mongoose 7.6
+  • JWT (jsonwebtoken)
+  • bcryptjs
+  • express-validator
+  • CORS
+  • dotenv
+
+Frontend:
+  • Vanilla JavaScript (ES6+)
+  • CSS3 (Grid, Flexbox)
+  • Font Awesome 6.4
+  • LocalStorage API
+  • Fetch API
+  • History API (SPA)
+
+Инструменты:
+  • npm
+  • nodemon (dev)
+  • PM2 (production)
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    РАЗМЕР ПРОЕКТА                             ║
+╚═══════════════════════════════════════════════════════════════╝
+
+Файлы:
+  • Backend: 7 файлов (~1000 строк)
+  • Frontend: 3 файла (~1500 строк)
+  • Документация: 8 файлов
+  • Всего: ~25 файлов
+
+Размер:
+  • Код: ~50 KB
+  • node_modules: ~50 MB (после npm install)
+  • База данных: ~1 MB (с данными)
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                    ПОРТЫ                                      ║
+╚═══════════════════════════════════════════════════════════════╝
+
+3000  - Express сервер (можно изменить в .env)
+27017 - MongoDB
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║              ГОТОВО К ИСПОЛЬЗОВАНИЮ!                          ║
+╚═══════════════════════════════════════════════════════════════╝
