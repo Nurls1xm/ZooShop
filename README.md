@@ -1,220 +1,220 @@
-# ZooShop.kz - Зоотауарлар дүкені
+# ZooShop.kz - Pet Shop E-commerce
 
-Қазақстандағы үй жануарларына арналған тауарлардың толық функционалды онлайн дүкені.
+A fully functional online pet shop for Kazakhstan with complete e-commerce features in Kazakh language.
 
-## 🎯 Мүмкіндіктер
+## 🎯 Features
 
-- ✅ Толық қазақша интерфейс (UTF-8 қолдауымен)
-- ✅ Тауарлар каталогы (иттер, мысықтар, құстар, балықтар, кеміргіштер)
-- ✅ Іздеу және фильтрлеу
-- ✅ Себет және тапсырыс жасау
-- ✅ Таңдаулылар тізімі
-- ✅ Пайдаланушы авторизациясы (тіркелу/кіру)
-- ✅ Төрт рөль: customer, manager, veterinarian, admin
-- ✅ 1000 пайдаланушы деректері
-- ✅ Адаптивті дизайн (мобильді құрылғыларға)
-- ✅ Ubuntu/Linux үйлесімділігі
+- ✅ Full Kazakh language interface (UTF-8 support)
+- ✅ Product catalog (dogs, cats, birds, fish, rodents)
+- ✅ Search and filtering
+- ✅ Shopping cart and checkout
+- ✅ Favorites list
+- ✅ User authentication (register/login)
+- ✅ Four roles: customer, manager, veterinarian, admin
+- ✅ 1000 pre-seeded users
+- ✅ Responsive design (mobile-friendly)
+- ✅ Ubuntu/Linux compatible
 
-## 🛠 Технологиялар
+## 🛠 Tech Stack
 
 ### Backend
 - Node.js + Express
-- MongoDB (UTF-8 қолдауымен)
-- JWT авторизация
-- bcryptjs (құпия сөзді хэштеу)
+- MongoDB (with UTF-8 support)
+- JWT authentication
+- bcryptjs (password hashing)
 
 ### Frontend
 - Vanilla JavaScript (SPA)
-- CSS3 (адаптивті дизайн)
-- Font Awesome иконкалары
+- CSS3 (responsive design)
+- Font Awesome icons
 
-## 📋 Орнату нұсқаулары (Ubuntu/Linux)
+## 📋 Installation Instructions (Ubuntu/Linux)
 
-### 1. Талаптар
+### 1. Prerequisites
 
 ```bash
-# Node.js орнату (18.x немесе жоғары)
+# Install Node.js (18.x or higher)
 curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
-# MongoDB орнату
+# Install MongoDB
 wget -qO - https://www.mongodb.org/static/pgp/server-6.0.asc | sudo apt-key add -
 echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/6.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-6.0.list
 sudo apt-get update
 sudo apt-get install -y mongodb-org
 
-# MongoDB іске қосу
+# Start MongoDB
 sudo systemctl start mongod
 sudo systemctl enable mongod
 ```
 
-### 2. Жобаны орнату
+### 2. Project Setup
 
 ```bash
-# Тәуелділіктерді орнату
+# Install dependencies
 npm install
 
-# .env файлын жасау
+# Create .env file
 cp .env.example .env
 
-# .env файлын өңдеу (қажет болса)
+# Edit .env file (if needed)
 nano .env
 ```
 
-### 3. Деректерді жүктеу
+### 3. Seed Database
 
 ```bash
-# Пайдаланушылар мен тауарларды жүктеу
+# Load users and products
 npm run seed
 ```
 
-### 4. Серверді іске қосу
+### 4. Start Server
 
 ```bash
-# Әзірлеу режимінде (nodemon)
+# Development mode (with nodemon)
 npm run dev
 
-# Өндіріс режимінде
+# Production mode
 npm start
 ```
 
-Сервер http://localhost:3000 мекенжайында іске қосылады.
+Server will start at http://localhost:3000
 
-## 📁 Жоба құрылымы
+## 📁 Project Structure
 
 ```
 zooshop-kz/
-├── models/              # MongoDB модельдері
-│   ├── User.js         # Пайдаланушы моделі
-│   ├── Product.js      # Тауар моделі
-│   └── Order.js        # Тапсырыс моделі
-├── routes/             # API маршруттары
-│   ├── auth.js         # Авторизация
-│   ├── products.js     # Тауарлар
-│   ├── orders.js       # Тапсырыстар
-│   └── users.js        # Пайдаланушылар
+├── models/              # MongoDB models
+│   ├── User.js         # User model
+│   ├── Product.js      # Product model
+│   └── Order.js        # Order model
+├── routes/             # API routes
+│   ├── auth.js         # Authentication
+│   ├── products.js     # Products
+│   ├── orders.js       # Orders
+│   └── users.js        # Users
 ├── middleware/         # Middleware
-│   └── auth.js         # JWT тексеру
-├── scripts/            # Скриптер
-│   └── seed.js         # Деректерді жүктеу
-├── public/             # Frontend файлдары
-│   ├── index.html      # Негізгі HTML
+│   └── auth.js         # JWT verification
+├── scripts/            # Scripts
+│   └── seed.js         # Database seeding
+├── public/             # Frontend files
+│   ├── index.html      # Main HTML
 │   ├── css/
-│   │   └── style.css   # Стильдер
+│   │   └── style.css   # Styles
 │   └── js/
-│       ├── app.js      # Негізгі логика
-│       └── router.js   # Маршруттау
-├── server.js           # Express сервер
-├── package.json        # Тәуелділіктер
-├── .env.example        # Конфигурация үлгісі
-└── README.md           # Бұл файл
+│       ├── app.js      # Main logic
+│       └── router.js   # Routing
+├── server.js           # Express server
+├── package.json        # Dependencies
+├── .env.example        # Configuration template
+└── README.md           # This file
 ```
 
-## 🔐 Әдепкі пайдаланушылар
+## 🔐 Default Users
 
-Барлық пайдаланушылардың әдепкі құпия сөзі: `password123`
+All users default password: `password123`
 
-Рөльдер:
-- `customer` - Қарапайым тұтынушы
-- `manager` - Менеджер
-- `veterinarian` - Ветеринар
-- `admin` - Әкімші
+Roles:
+- `customer` - Regular customer
+- `manager` - Manager
+- `veterinarian` - Veterinarian
+- `admin` - Administrator
 
-## 🌐 API маршруттары
+## 🌐 API Routes
 
-### Авторизация
-- `POST /api/auth/register` - Тіркелу
-- `POST /api/auth/login` - Кіру
+### Authentication
+- `POST /api/auth/register` - Register
+- `POST /api/auth/login` - Login
 
-### Тауарлар
-- `GET /api/products` - Барлық тауарлар
-- `GET /api/products/:id` - Жеке тауар
-- `GET /api/products/filter/hits` - Хит тауарлар
-- `GET /api/products/filter/new` - Жаңа тауарлар
-- `GET /api/products/filter/discounts` - Жеңілдіктер
+### Products
+- `GET /api/products` - Get all products
+- `GET /api/products/:id` - Get single product
+- `GET /api/products/filter/hits` - Get hit products
+- `GET /api/products/filter/new` - Get new products
+- `GET /api/products/filter/discounts` - Get discounted products
 
-### Тапсырыстар (авторизация қажет)
-- `POST /api/orders` - Тапсырыс жасау
-- `GET /api/orders/my` - Менің тапсырыстарым
-- `GET /api/orders/:id` - Жеке тапсырыс
+### Orders (authentication required)
+- `POST /api/orders` - Create order
+- `GET /api/orders/my` - Get my orders
+- `GET /api/orders/:id` - Get single order
 
-### Пайдаланушы (авторизация қажет)
-- `GET /api/users/profile` - Профильді алу
-- `PUT /api/users/profile` - Профильді жаңарту
-- `GET /api/users/favorites` - Таңдаулылар
-- `POST /api/users/favorites/:productId` - Таңдаулыларға қосу/алу
+### User (authentication required)
+- `GET /api/users/profile` - Get profile
+- `PUT /api/users/profile` - Update profile
+- `GET /api/users/favorites` - Get favorites
+- `POST /api/users/favorites/:productId` - Add/remove favorite
 
-## 🔧 UTF-8 қолдауы
+## 🔧 UTF-8 Support
 
-Жоба толық UTF-8 қолдауымен жасалған:
+The project is built with full UTF-8 support:
 
 - ✅ HTML: `<meta charset="UTF-8">`
 - ✅ MongoDB: `collation: { locale: 'kk', strength: 2 }`
 - ✅ Express: `express.json({ charset: 'utf-8' })`
-- ✅ Файлдар: UTF-8 кодтауымен сақталған
+- ✅ Files: Saved with UTF-8 encoding
 
-Қазақша әріптер (ә, ғ, қ, ң, ө, ұ, ү, і) дұрыс көрсетіледі.
+Kazakh characters (ә, ғ, қ, ң, ө, ұ, ү, і) display correctly.
 
-## 🚀 Өндіріске шығару
+## 🚀 Production Deployment
 
 ```bash
-# PM2 орнату
+# Install PM2
 npm install -g pm2
 
-# Қосымшаны іске қосу
+# Start application
 pm2 start server.js --name zooshop
 
-# Автоматты іске қосу
+# Enable auto-start
 pm2 startup
 pm2 save
 ```
 
-## 📱 Беттер
+## 📱 Pages
 
-- `/` - Басты бет
-- `/catalog` - Каталог (фильтрлермен)
-- `/about` - Біз туралы
-- `/delivery` - Жеткізу
-- `/payment` - Төлем
-- `/returns` - Қайтару
-- `/contacts` - Байланыс
+- `/` - Home page
+- `/catalog` - Catalog (with filters)
+- `/about` - About us
+- `/delivery` - Delivery info
+- `/payment` - Payment methods
+- `/returns` - Returns policy
+- `/contacts` - Contact us
 
-## 🎨 Дизайн ерекшеліктері
+## 🎨 Design Features
 
-- Жасыл түстер палитрасы (#2c5f2d)
-- Минималистік дизайн
-- Hover эффектілері
-- Адаптивті сетка
-- Иконкалар (Font Awesome)
+- Green color palette (#2c5f2d)
+- Minimalist design
+- Hover effects
+- Responsive grid
+- Icons (Font Awesome)
 
-## 🐛 Мәселелерді шешу
+## 🐛 Troubleshooting
 
-### MongoDB қосылмайды
+### MongoDB not connecting
 ```bash
 sudo systemctl status mongod
 sudo systemctl restart mongod
 ```
 
-### Порт бос емес
+### Port already in use
 ```bash
-# .env файлында портты өзгерту
+# Change port in .env file
 PORT=3001
 ```
 
-### Кодтау мәселелері
-Барлық файлдар UTF-8 форматында сақталғанын тексеріңіз.
+### Encoding issues
+Make sure all files are saved with UTF-8 encoding.
 
-## 📞 Қолдау
+## 📞 Support
 
-Сұрақтар туындаса:
+If you have questions:
 - Email: info@zooshop.kz
-- Телефон: +7 (777) 123-45-67
+- Phone: +7 (777) 123-45-67
 - WhatsApp: +7 (777) 123-45-67
 
-## 📄 Лицензия
+## 📄 License
 
 MIT License
 
 ---
 
-Жасалды ❤️ Қазақстанда
+Made with ❤️ in Kazakhstan
