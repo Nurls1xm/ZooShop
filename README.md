@@ -14,6 +14,7 @@ A fully functional online pet shop for Kazakhstan with complete e-commerce featu
 - ✅ 1000 pre-seeded users
 - ✅ Responsive design (mobile-friendly)
 - ✅ Ubuntu/Linux compatible
+- ✅ **AI Chat Assistant** (Groq API integration)
 
 ## 🛠 Tech Stack
 
@@ -22,6 +23,7 @@ A fully functional online pet shop for Kazakhstan with complete e-commerce featu
 - MongoDB (with UTF-8 support)
 - JWT authentication
 - bcryptjs (password hashing)
+- Groq SDK (AI assistant)
 
 ### Frontend
 - Vanilla JavaScript (SPA)
@@ -57,8 +59,9 @@ npm install
 # Create .env file
 cp .env.example .env
 
-# Edit .env file (if needed)
+# Edit .env file and add your Groq API key
 nano .env
+# Add: GROQ_API_KEY=your_groq_api_key_here
 ```
 
 ### 3. Seed Database
@@ -143,6 +146,29 @@ Roles:
 - `PUT /api/users/profile` - Update profile
 - `GET /api/users/favorites` - Get favorites
 - `POST /api/users/favorites/:productId` - Add/remove favorite
+
+### AI Chat Assistant
+- `POST /api/ai-chat/message` - Send message to AI
+- `GET /api/ai-chat/history/:sessionId` - Get chat history
+- `DELETE /api/ai-chat/history/:sessionId` - Clear chat history
+- `POST /api/ai-chat/product-info` - Get AI product recommendations
+- `GET /api/ai-chat/quick-answers` - Get quick answers
+- `POST /api/ai-chat/feedback` - Send feedback
+
+## 🤖 AI Chat Assistant
+
+The project includes an AI-powered chat assistant using Groq API:
+
+- **Kazakh language support** - Communicates in Kazakh
+- **Product recommendations** - Suggests products based on user needs
+- **Customer support** - Answers questions about delivery, payment, returns
+- **Pet care advice** - Provides tips for pet care
+- **Session history** - Maintains conversation context
+
+To use the AI assistant:
+1. Get a free API key from [Groq Console](https://console.groq.com)
+2. Add it to your `.env` file: `GROQ_API_KEY=your_key_here`
+3. The chat widget will appear in the bottom-right corner of the website
 
 ## 🔧 UTF-8 Support
 

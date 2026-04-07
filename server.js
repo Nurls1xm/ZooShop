@@ -25,6 +25,7 @@ app.use('/api/auth', require('./routes/auth'));
 app.use('/api/products', require('./routes/products'));
 app.use('/api/orders', require('./routes/orders'));
 app.use('/api/users', require('./routes/users'));
+app.use('/api/ai-chat', require('./routes/ai-chat'));
 
 // Барлық басқа маршруттар үшін index.html қайтару
 app.get('*', (req, res) => {
